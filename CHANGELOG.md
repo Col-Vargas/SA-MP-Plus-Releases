@@ -1,5 +1,34 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.22.0 — 2026-12-15 01:05 UTC+3
+
+- **Protokol:** `v21` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `da88319`
+- **GitHub Release:** [v0.22.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.22.0)
+
+### Yama Notları / Patch Notes
+- Tam bağımsız SA-MP+ kurulumu: Klasik SA-MP kurulu olmadan temiz GTA: San Andreas 1.0 US üzerinde tek başına \setup.exe\ ile eksiksiz ve çökmesiz kurulum.
+- Tahribatsız CRT \open\ (\
+
+### SHA-256 Doğrulama Özetleri
+```text
+2c11dc3f45398c3874bc35b37e3d45349b57579659e990559f11b85b49a475df  setup.exe
+5ec23f31a3c1ddc353a73cf9ae1987d1484cba70f0e9e7fbf8c6d29ca3e0a331  samp-launcher.exe
+e7a1f0d238a75eea7db66da033f74c1249b346ab621d24d6be72cc9e1b104ba8  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
+6c94066b255c2cae8eaf4d2901c83e78677d58b1d651ca7a84b6989a07d05224  sampplus-main.scm
+73d6ced76ee530750e24913538cd98d8b979d50fc3c28eb4091f7e415f808827  sampplus-script.img
+bc83bae3f70f82108f13f72eca8d92e28a3d077760f3bf809324cc307c17009a  sampplus-stream.ini
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  sampplus-tracks-empty.dat
+0969f9a3cc4a40f34291eb99c8b4a54139e3adfd856b29e865754bcb6bc0d0ca  sampgui.png
+894b8e4cc73e39151ff07040b15e3966e2c30d5dc63808ff17d8703b024fb5e7  mouse.png
+3cc4864320b2fb4791f129e4ef23705c963a72726059fdf8b1344531c8c13ff8  samp-server-windows-x64.exe
+4ffac70614d18f8e71403a5562d30252819f0844a87c5a72be5fc74d63d4e88e  server.cfg.example
+```
+
+---
+
 ## v0.21.1 — 2026-12-15 00:02 UTC+3
 
 - **Protokol:** `v21` (`SAMP 0.3DL-R2`)
@@ -49,4 +78,5 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
