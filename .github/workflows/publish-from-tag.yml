@@ -1,0 +1,56 @@
+name: Publish GitHub Release from Tag
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout tag
+        uses: actions/checkout@v4
+
+      - name: Publish GitHub Release from latest/
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          if [ ! -f latest/SHA256SUMS.txt ]; then
+            echo "::error::latest/SHA256SUMS.txt missing at tag $TAG"
+            exit 1
+          fi
+          (cd latest && sha256sum -c SHA256SUMS.txt)
+
+          NOTES_FILE=$(mktemp)
+          awk -v tag="## ${TAG} " '
+            index($0, tag) == 1 { capture=1; next }
+            capture && /^---$/ { exit }
+            capture { print }
+          ' CHANGELOG.md > "$NOTES_FILE" || true
+          if [ ! -s "$NOTES_FILE" ]; then
+            echo "SA-MP+ release ${TAG} (SHA-256 verified)." > "$NOTES_FILE"
+          fi
+
+          ASSETS=()
+          for f in latest/samp-launcher.exe latest/sampplus.dll latest/vorbisFile.dll latest/dxvk.conf latest/samp-server-windows-x64.exe latest/samp-server-linux-x64 latest/server.cfg.example latest/SHA256SUMS.txt; do
+            if [ -f "$f" ]; then
+              ASSETS+=("$f")
+            fi
+          done
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${ASSETS[@]}" --clobber
+            gh release edit "$TAG" --title "SA-MP+ $TAG (SAMP 0.3DL-R2)" --notes-file "$NOTES_FILE"
+          else
+            gh release create "$TAG" "${ASSETS[@]}" \
+              --verify-tag \
+              --title "SA-MP+ $TAG (SAMP 0.3DL-R2)" \
+              --notes-file "$NOTES_FILE"
+          fi

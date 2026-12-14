@@ -1,0 +1,49 @@
+# ============================================================
+# SAMP 0.3DL-R2 Dedicated Server Configuration (server.cfg)
+# ============================================================
+# Place this file next to samp-server (as `server.cfg`) or pass:
+#   samp-server --config /path/to/server.cfg
+
+# Bind IPv4/IPv6 address (`0.0.0.0` listens on all public + local interfaces).
+bind 0.0.0.0
+
+# Shared TCP game port AND UDP SMP2 server-browser query port.
+# Make sure BOTH TCP/<port> and UDP/<port> are open in your VDS firewall!
+port 7777
+
+# Public server identity advertised in UDP query replies and in-game welcome.
+hostname SAMP 0.3DL-R2 Public Server
+gamemode Freeroam R2
+language English
+
+# Maximum concurrent player slots (1..=1000).
+maxplayers 100
+
+# Optional join password (leave blank for an open server).
+# password mysecret
+
+# Enable (`1`) or disable (`0`) the UDP SMP2 server-list query responder.
+query 1
+
+# Optional Pawn `.amx` gamemode path (relative paths resolve next to server.cfg).
+# gamemode_amx gamemodes/zmod.amx
+
+# Built-in sandbox commands (/kill, /dialog, /gametext).
+# Automatically OFF when gamemode_amx is set; set `1` only for testing.
+dev_commands 0
+
+# Public VDS anti-flood limits:
+# Maximum concurrent TCP connections from a single IP (`0` = unlimited).
+max_connections_per_ip 8
+# Seconds before an idle connection is closed (5..=3600).
+idle_timeout 90
+
+# World settings (optional; `0` = off, `1` = on):
+vehicle_names 0
+zone_names 0
+ambient_gunfire 0
+sun_corona 0
+idle_animations 0
+show_name_tags 1
+name_tag_distance 70.0
+name_tag_los 1
