@@ -1,5 +1,33 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.22.2 — 2026-12-15 02:00 UTC+3
+
+- **Protokol:** `v21` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `27da700`
+- **GitHub Release:** [v0.22.2](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.22.2)
+
+### Yama Notları / Patch Notes
+Yüksek FPS silahla nişan alırken sağa-sola (aim-strafe) kasılma düzeltmesi: (1) CTaskSimpleUseGun::ControlGunMove (0x0061E0CC) adresinde CTimer::ms_fTimeStep'i iptal ederek 180-240+ FPS'te 6x-8x sıçramalı/kasılmalı strafe üreten AIM_STRAFE_ACCEL_BITS ters-dt yönlendirmesi kaldırıldı; GTA'nın yerel zaman-bağımsız dt * 0.07f (3.5 birim/sn) akıcılığı korundu; (2) Koşulsuz 0x0061E5E4 NOP yerine CTaskSimpleUseGun::SetMoveAnim tek çağrı noktasına (0x0062A590 -> 0x0061E3F0) koşullu sarmalayıcı hook eklendi: yüksek FPS'te aktif nişan hareketinde m_MoveCmd korunurken çömelme, !bMoveFire ateş, nişanı bırakma ve F2 High-FPS Engine Fixes kapalı durumlarında bayat yön sızdırmadan temiz sıfırlanır.
+
+### SHA-256 Doğrulama Özetleri
+```text
+409a902e41c57c1657e6367d2b584bafdf6199359858959642d7275cf46b8256  setup.exe
+fa3992af7cf592b45432232ba6155a211661c63767e7f69ed96d462bad20a711  samp-launcher.exe
+31d934af185fa0313d2ac6ffd03caa42897e621f5584fc5ba881dad2969b2e95  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
+58761ad47f8237d410f4b23b833350085b7a6fbe2342fbca0fd9a1dfe3482acf  sampplus-main.scm
+73d6ced76ee530750e24913538cd98d8b979d50fc3c28eb4091f7e415f808827  sampplus-script.img
+bc83bae3f70f82108f13f72eca8d92e28a3d077760f3bf809324cc307c17009a  sampplus-stream.ini
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  sampplus-tracks-empty.dat
+0969f9a3cc4a40f34291eb99c8b4a54139e3adfd856b29e865754bcb6bc0d0ca  sampgui.png
+894b8e4cc73e39151ff07040b15e3966e2c30d5dc63808ff17d8703b024fb5e7  mouse.png
+3cc4864320b2fb4791f129e4ef23705c963a72726059fdf8b1344531c8c13ff8  samp-server-windows-x64.exe
+4ffac70614d18f8e71403a5562d30252819f0844a87c5a72be5fc74d63d4e88e  server.cfg.example
+```
+
+---
+
 ## v0.22.1 — 2026-12-15 01:36 UTC+3
 
 - **Protokol:** `v21` (`SAMP 0.3DL-R2`)
@@ -106,6 +134,7 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
 
 
