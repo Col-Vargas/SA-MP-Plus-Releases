@@ -1,5 +1,33 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.22.1 — 2026-12-15 01:36 UTC+3
+
+- **Protokol:** `v21` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `96fa97e`
+- **GitHub Release:** [v0.22.1](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.22.1)
+
+### Yama Notları / Patch Notes
+Spawn crash (0x0046FF3E), görünmez CJ (skin 0) ve sınıf seçimi pozisyon düzeltmeleri: (1) Wave 5A'da CPopulation::AddPed (0x00612710) NULL döndüren yama kaldırılıp yerine üst seviye CPopulation::Update (0x00616650) ve CPopulation::AddToPopulation (0x00614720) kapatma yamaları eklendi, PED_DENSITY/CAR_DENSITY 0.0 yapıldı; (2) Temiz-oda sampplus-main.scm (1301 B) başlangıç noktası açık bulvara (1958.38, 1343.16, 15.37) taşındı ve 070D BUILD_PLAYER_MODEL + 03DE/01EB eklendi, script_rpc'de yerel skin 0 için ilk CClothes::RebuildPlayer garanti altına alındı; (3) Sınıf seçimi sırasında sunucunun OnPlayerRequestClass SetPlayerPos teleportu CStreaming::RequestCollision ile anında uygulanır hale getirildi.
+
+### SHA-256 Doğrulama Özetleri
+```text
+db5743fc24f0e05eada93887afd37f8e0fa70f5e575a4584d99070d76ddc4c8b  setup.exe
+672ff0458578b98b59e8b5bf2158c20d9d0b280ef593458dad24b021f5f7b0f9  samp-launcher.exe
+97ed612c7deb34fefacc42be76ea149060243c95360916dcf1b1437fa72a1199  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
+58761ad47f8237d410f4b23b833350085b7a6fbe2342fbca0fd9a1dfe3482acf  sampplus-main.scm
+73d6ced76ee530750e24913538cd98d8b979d50fc3c28eb4091f7e415f808827  sampplus-script.img
+bc83bae3f70f82108f13f72eca8d92e28a3d077760f3bf809324cc307c17009a  sampplus-stream.ini
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  sampplus-tracks-empty.dat
+0969f9a3cc4a40f34291eb99c8b4a54139e3adfd856b29e865754bcb6bc0d0ca  sampgui.png
+894b8e4cc73e39151ff07040b15e3966e2c30d5dc63808ff17d8703b024fb5e7  mouse.png
+3cc4864320b2fb4791f129e4ef23705c963a72726059fdf8b1344531c8c13ff8  samp-server-windows-x64.exe
+4ffac70614d18f8e71403a5562d30252819f0844a87c5a72be5fc74d63d4e88e  server.cfg.example
+```
+
+---
+
 ## v0.22.0 — 2026-12-15 01:05 UTC+3
 
 - **Protokol:** `v21` (`SAMP 0.3DL-R2`)
@@ -78,5 +106,6 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
 
