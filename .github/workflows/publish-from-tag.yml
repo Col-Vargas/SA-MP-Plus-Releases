@@ -39,7 +39,7 @@ jobs:
           fi
 
           ASSETS=()
-          for f in latest/samp-launcher.exe latest/sampplus.dll latest/vorbisFile.dll latest/dxvk.conf latest/samp-server-windows-x64.exe latest/samp-server-linux-x64 latest/server.cfg.example latest/SHA256SUMS.txt; do
+          for f in latest/setup.exe latest/samp-launcher.exe latest/sampplus.dll latest/vorbisFile.dll latest/dxvk.conf latest/samp-server-windows-x64.exe latest/samp-server-linux-x64 latest/server.cfg.example latest/SHA256SUMS.txt; do
             if [ -f "$f" ]; then
               ASSETS+=("$f")
             fi
