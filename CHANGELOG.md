@@ -1,5 +1,32 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.23.0 — 2026-12-15 23:28 UTC+3
+
+- **Protokol:** `v25` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `e84b782`
+- **GitHub Release:** [v0.23.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.23.0)
+
+### Yama Notları / Patch Notes
+- İstemci (sampplus.dll, protokol v25): Uzak oyuncu ve araç hareketleri paketler arası ara değerleme (interpolation) ile yumuşatıldı; araç yönü kare bazlı yumuşatma eklendi.
+- Radar & Arayüz: Oyuncu ve araç blipleri orijinal SA-MP davranışına hizalandı (SetPlayerColor, SetPlayerMarkerForPlayer, ShowPlayerMarkers, uzaktaki oyuncular radarda görünür); diyaloglar orijinal DXUT ölçüleri ve sampgui.png öğeleriyle güncellendi; sınıf seçimine orijinal sesler ve kamera geçişi eklendi; /hud varsayılanları tek oyunculu GTA ile eşlendi.
+- Oynanış & Kararlılık: AFK dönüşünde gecikme ve eski görüntü sorunu giderildi, AFK oyuncular hasar almıyor; silah hasarı vücut bölgesinden bağımsız orijinal SA-MP değerlerine alındı; motoru kapalı araçlar hasar almıyor ve SetVehicleParamsEx motor durumu uygulanıyor; benzin tankı patlaması kapatıldı; uzak ped silinme, uzak sürücü görünmeme ve ölüm kamerası zemin bozulması çökmeleri (C-40, C-41, C-42) ile bağlantı kopması/yeniden bağlanma ve sohbet spamı düzeltildi; Windows tuşu yalnızca tek basışta küçültüyor.
+- Launcher (samp-launcher.exe): Kapanış/splash bellek güvenliği (UAF), modal diyalog yeniden giriş koruması, odak/caret yönetimi, sunucu listesi filtre/sıralama/yenileme durum senkronizasyonu ve atomik geri almalı (rollback) güncelleyici güvenilirlik düzeltmeleri.
+- Kurulum Programı (SA-MP-Plus-Setup.exe): Yeni kurulum programı (samp-installer, C-46); doğrulanmış GTA San Andreas 1.0 US klasörüne temiz kurulum ve kaldırma desteği.
+- Sunucu & Ağ (samp-server, samp-enet): NPC botları (ConnectNPC, a_npc natives, .rec oynatma/kaydı, görüş hattı kontrolü, NPC_AimAtNearestPlayer, C-45), Network Guard (durumsuz çerez, messageslimit, IP itibarı, BlockIpAddress, saldırı modu, C-44), OnPlayerInteriorChange ve ENet kararlılık düzeltmeleri (N-02, N-04).
+
+### SHA-256 Doğrulama Özetleri
+```text
+d93d85776e191750f88975248750ca661f3c853287bf0b89763d85ff52516c8d  SA-MP-Plus-Setup.exe
+b314aca88bceddb66841a674f781df883156d889a69bebeecf6e3a345bdf47f8  samp-launcher.exe
+6460810ff08b1391e3b4ce55ca2a442276547d6a9616bebc442b570001a9cefb  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
+4e41b9150d6f28355c18e3c4eb1d2080d483ed0e6b4522a6c81a27d30e99c108  samp-server-windows-x64.exe
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.22.2 — 2026-12-15 02:00 UTC+3
 
 - **Protokol:** `v21` (`SAMP 0.3DL-R2`)
@@ -134,6 +161,7 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
 
 
