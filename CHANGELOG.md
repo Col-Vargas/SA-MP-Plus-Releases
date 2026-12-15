@@ -1,5 +1,31 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.23.1 — 2026-12-16 01:08 UTC+3
+
+- **Protokol:** `v25` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `d6596eb`
+- **GitHub Release:** [v0.23.1](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.23.1)
+
+### Yama Notları / Patch Notes
+- Oyun İçi F2 Etkileşimli HUD Düzenleyici: 11 HUD öğesinin tamamı (Radar, Can Barı, Zırh Barı, Nefes Barı, Silah İkonu, Mermi Sayısı, Para, Saat, Aranma Yıldızları, Sohbet Penceresi, Ölüm Listesi) ekrandan doğrudan tıklanıp sürüklenerek taşınabiliyor ve 8 köşe/kenar tutamacından boyutlandırılabiliyor.
+- Ayrıntılı Öğe Denetçisi (F2 HUD Layout sekmesi): Taşınabilir ve sola/sağa kenetlenebilir F2 paneli; seçili öğe için Görünürlük, Konum X/Y, Büyüklük (Ölçek), Genişlik (X), Uzunluk/Yükseklik (Y), manyetik ızgara/kenar yapışması, hayalet önizleme kutuları ve Öğeyi Sıfırla / Tümünü Sıfırla kontrolleri.
+- Otomatik AFK Koruması ve ESC Kısayolu: F2 düzenleyici açıkken sunucuya otomatik AFK/Paused bilgisi gönderilir (hasar koruması aktif, canlı HUD ekranda kalır); GTA ESC duraklatma menüsüne eklenen SA-MP+ HUD Editor [F2] kısayolu tek tıkla ESC menüsünü kapatıp doğrudan HUD Düzenleyiciye geçer.
+- Doğrulanan GTA SA 1.0 US HUD Kancaları: 16 Radar X/Y işaretçi yönlendirmesi, CRadar::DrawBlips ve CHud::DrawPlayerInfo/DrawWanted öğe bazlı kancaları ile harita, çerçeve, kuzey ikonu ve tüm radar blipleri her konum ve boyutta birebir hizalı kalır.
+- Launcher HUD Düzenleyici (samp-launcher.exe): Ayarlar penceresinden ve Araçlar menüsünden açılan 16:9 etkileşimli önizleme tuvali + öğe denetçisi içeren ayrı HUD Düzenleyici penceresi; oyun içi F2 ile sa-mp.cfg üzerinden tam çift yönlü senkron.
+
+### SHA-256 Doğrulama Özetleri
+```text
+3aab619e75b618c16367a675ef8c0f60af6f9f76296c01ad36d387363bcb51b9  SA-MP-Plus-Setup.exe
+757745c17b9e49d07657e5d997dfa85a5751d6af41a026e03b5219d945e8c80c  samp-launcher.exe
+96f25118e5b4ae6e365f2f8f000a9fa7e8e8f60f0600b4dfe141527176c555c5  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
+4e9caa52cf9da955b729a8638327a215614e8666fee7955a39bceb275a3e4ceb  samp-server-windows-x64.exe
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.23.0 — 2026-12-15 23:28 UTC+3
 
 - **Protokol:** `v25` (`SAMP 0.3DL-R2`)
@@ -161,6 +187,7 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
 
 
