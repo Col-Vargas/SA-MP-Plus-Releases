@@ -1,5 +1,30 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.23.2 — 2026-12-16 02:05 UTC+3
+
+- **Protokol:** `v25` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `e957975`
+- **GitHub Release:** [v0.23.2](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.23.2)
+
+### Yama Notları / Patch Notes
+- Oyun içi F2 HUD/Ekran Düzenleyici klasik GTA:SA / SA-MP TextDraw stiline geçirildi (yarı saydam siyah UseBox zemin, ince gri çerçeveler, GTA kum-altın vurgu ve gölgeli tipografi; ekrandaki HUD kutuları ve ESC kısayol butonu da aynı sade tasarıma uyarlandı).
+- F2 paneli 560 px genişliğe ferahlatıldı ve her slider satırı çakışmasız 3 sütuna ayrıldı (Etiket | [-] [saf slider çubuğu] [+] | ayrı Değer Kutusu); yazıların slider ve topuz üstüne binmesi tamamen giderildi.
+- F2 HUD Layout sekmesine canlı konum/boyut bilgi şeridi, bölüm başlıkları, 6 hızlı konum preseti (Auto, Top-L, Top-R, Center, Bot-L, Bot-R), hassasiyet adımı seçici (Step: Normal 5% / Fine 1%) ve kutu görünürlüğü anahtarı (Boxes: All / Selected) eklendi.
+- GTA:SA CHud::DrawHealthBar (0x00589270) sağa yaslı bar hesabı (109/176) düzeltilerek Can Barı seçim çerçevesi ile kırmızı can barının varsayılan ve taşınmış/ölçeklenmiş konumlarda birebir örtüşmesi sağlandı; ekranın üst kenarına yapışan öğelerin etiketleri artık kendi kutusunun sol-üst içine yerleşiyor.
+
+### SHA-256 Doğrulama Özetleri
+```text
+15232ae2d33034938c3940b06412473aee22e524b14b58e0d06144971395f7d0  SA-MP-Plus-Setup.exe
+d02a5f6681b2d638bf17400f1d215c58ca598b7a096b962085294d6739c406f8  samp-launcher.exe
+e603346924e4a09734044e4687b07f841761fb4d1a8d415a43f9403164235d20  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
+67233e233d3c7387dbaaf6ec5b857343fccbbf02fe4715ef5b3d31062f18a093  samp-server-windows-x64.exe
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.23.1 — 2026-12-16 01:08 UTC+3
 
 - **Protokol:** `v25` (`SAMP 0.3DL-R2`)
@@ -187,6 +212,7 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
 
 
