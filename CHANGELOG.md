@@ -1,5 +1,29 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.24.1 — 2026-12-16 05:29 UTC+3
+
+- **Protokol:** `v26` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `19031d1`
+- **GitHub Release:** [v0.24.1](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.24.1)
+
+### Yama Notları / Patch Notes
+- Uzak Oyuncu Yürüyüş ve Araç Sürüşü Düzeltmesi (CRITICAL C-51): gta/interp.rs MTA tarzı hata düzeltmeli senkron (Correction) modeline geçirildi; her paket yalnızca konum sapmasını ölçüp bir paket aralığı (50-150 ms) boyunca yumuşakça uyguluyor. Böylece GTA'nın yürüme/koşma animasyonları ve yerle teması bozulmuyor, diğer oyuncuların araçları fizik çatışması olmadan titremeden ilerliyor.
+- Yerdeki Ped Yüksekliği ve Yumuşak Araç Yönü: Yerde yürüyen uzak pedin yüksekliği GTA çarpışmasına bırakılıyor (yere gömülme yok); araç yönü yumuşakça pakete yaklaşıyor, büyük sapmalarda (~60°+) veya ışınlama sınırlarında (yaya 2.5 m / 1 m, araç 8 m / 0.5 m, hava/tekne 5 m) anında oturuyor.
+- Gösterim Gecikmesi Kaldırıldı: Tuşlar, yön ve pozisyon tek paketten senkronize ediliyor (Protokol v26 korunuyor).
+
+### SHA-256 Doğrulama Özetleri
+```text
+a0c68104b0a1bbf85f416b87cbaa66d5c958600efe6077b9c9920d0554583f26  SA-MP-Plus-Setup.exe
+26033ae1d34d5fdfdef39b7f66ced3fbf668ce3662a07a5bbc5777a2dda7a610  samp-launcher.exe
+04187b2536bc72d7e2c94f9465349f2af59833e88798d67ace857547f8f94ba4  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
+3824de144bd7e943342f23172644fa54d686bc098c8ff0b0bc3741cc8ddc3456  samp-server-windows-x64.exe
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.24.1 — 2026-12-16 05:23 UTC+3
 
 - **Protokol:** `v16` (`SAMP 0.3DL-R2`)
@@ -284,6 +308,7 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
 
 
