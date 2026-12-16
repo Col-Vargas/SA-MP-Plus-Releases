@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.23.3 — 2026-12-16 03:24 UTC+3
+
+- **Protokol:** `v25` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `8f7995f`
+- **GitHub Release:** [v0.23.3](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.23.3)
+
+### Yama Notları / Patch Notes
+- WorldGuard (Interior Güvenlik Ağı): İç mekân (interior) geçişlerinden sonra oluşan gri boşluk ve haritadan düşme sorunlarına karşı 250 ms aralıkla GTA alanı (CGame::currArea) ile ped alanını (+0x2F) karşılaştıran, 1 sn uyumsuzlukta ped alanını ve sahneyi yeniden yükleyen, altında 300 m çarpışma bulunmadan düşen pedi (araç ve paraşüt hariç) 1 sn sonra sahneyi yenileyip 3 sn sonra son güvenli konuma geri alan koruma eklendi.
+- TogglePlayerHudElement (Sunucu Tarafından HUD Gizleme): Pawn için yeni TogglePlayerHudElement(playerid, HUD_ELEMENT:element, bool:toggle) native'i (HUD_ELEMENT_RADAR, HUD_ELEMENT_MAP, HUD_ELEMENT_STATS, HUD_ELEMENT_ALL) ve ScriptRpc::SetHudHidden desteği eklendi; sunucular oyuncunun radarı, ESC harita sayfası ve HUD istatistiklerini bağımsız olarak açıp kapatabiliyor.
+
+### SHA-256 Doğrulama Özetleri
+```text
+d9dcb5a6ea5d2e3db1f3e730eef94bdd6dd2ef3ffe306c2d705d721e4672b542  SA-MP-Plus-Setup.exe
+a7b3384eefd07a8fef38b76530d6c9be9d26478570298864bb69b99a049273bc  samp-launcher.exe
+4bdcadf055683eff545d63de82ba793f31534633fcfba4b9b06033ff46e325ef  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
+2909b5d3dc29c017e7249be663db72f6dd0afe89fb7f3dbff6f449187d56608e  samp-server-windows-x64.exe
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.23.2 — 2026-12-16 02:05 UTC+3
 
 - **Protokol:** `v25` (`SAMP 0.3DL-R2`)
@@ -212,6 +235,7 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
 
 
