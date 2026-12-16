@@ -1,5 +1,32 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.24.1 — 2026-12-16 05:23 UTC+3
+
+- **Protokol:** `v16` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `19031d1`
+- **GitHub Release:** [v0.24.1](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.24.1)
+
+### Yama Notları / Patch Notes
+- Sürüm 0.24.1 (`19031d1`)
+- Uzak oyuncu yürüyüşü ve araç sürüşü düzeldi: hata düzeltmeli senkron (`508e12b`)
+- Sürüm 0.24.0 (`44db1a1`)
+- Senkron modeli belgelendi: SYNC_MODEL.md ve CRITICAL C-57–C-60 (`514d50a`)
+- Senaryo animasyonları herkeste oynuyor: ApplyAnimation ve ClearAnimations (`9391f09`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+d76d16533517589047d2c9e015a7a239b5598213117304b9e52132a1bc86683e  SA-MP-Plus-Setup.exe
+9da00956779e5ea1a0dfb3fd18ae1787d4350b0583974e47021ba4bcd5332871  samp-launcher.exe
+528ccb9f73d09db8c2517f9a8b7b7b6baf5597265323b0cac1cc38949eec9204  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+95c8593e62a14d25c603e25105b1b08c3573f14699453150ad61876f5791e3bb  samp-server-windows-x64.exe
+c8025711ffd0411696144359a0beef680412a1100ffccc4eb6c86c9eb90b6b89  samp-server-linux-x64
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.24.0 — 2026-12-16 02:14 UTC+3
 
 - **Protokol:** `v26` (`SAMP 0.3DL-R2`)
