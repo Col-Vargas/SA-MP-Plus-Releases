@@ -1,5 +1,27 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.24.0 — 2026-12-16 02:14 UTC+3
+
+- **Protokol:** `v26` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `44db1a1`
+- **GitHub Release:** [v0.24.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.24.0)
+
+### Yama Notları / Patch Notes
+Protokol 26 / Protocol 26: MTA tarzı senkron. Vuruş tepkisi (düşme, sarsılma) her ekranda aynı; mermi senkronu ve OnPlayerWeaponShot; silah çekme senkronu; araç sürücü koltuğu sunucuda, Car Jacked; yolcu drive-by; ApplyAnimation herkeste. Eski (protokol 25) sunuculara bu sürümle girilemez. / Hit reactions match on every screen; bullet sync; weapon sync; server-arbitrated driver seat; passenger drive-by; script animations for everyone. Protocol 25 servers need updating.
+
+### SHA-256 Doğrulama Özetleri
+```text
+57dd90199db2df93d5168ee59dfd7cd1e82f9db15100a3d576eeb06c75373c3c  SA-MP-Plus-Setup.exe
+942ba205d6e0a0980fc3b4f4c19f2e43dcd1c4a89830e3a1665fe8acab993b76  samp-launcher.exe
+3d4f5ae5d2f68d8976e3ce2e0d61b468a2fe1cad445e3f559655163f7de16d70  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+ae4e4736a984fa95b3981a8b5522e860579251f5b933e90742c7ee2d43fdaa60  samp-server-windows-x64.exe
+0646145d941effaffc27ab778912c8b4123f02f659b3f58db95b855811fd8097  server.cfg.example
+```
+
+---
+
 ## v0.23.3 — 2026-12-16 03:24 UTC+3
 
 - **Protokol:** `v25` (`SAMP 0.3DL-R2`)
@@ -235,6 +257,7 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
 
 
