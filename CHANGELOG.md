@@ -1,5 +1,27 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.26.0 — 2026-12-17 03:42 UTC+3
+
+- **Protokol:** `v28` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `455171c`
+- **GitHub Release:** [v0.26.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.26.0)
+
+### Yama Notları / Patch Notes
+Protokol 28 / Protocol 28: Tek seferlik animasyonlar (dövüş hareketi, tırmanma, düşme, kalkma) her ekranda aynı oynuyor. Araçtan inen ya da araca binen oyuncu artık görünmez kalmıyor veya aracın çatısına çıkmıyor. Protokol 27 sunucularına bu sürümle girilemez. / One-shot animations play the same on every screen; a player leaving a car is no longer invisible or on the roof. Protocol 27 servers need updating.
+
+### SHA-256 Doğrulama Özetleri
+```text
+19d5e0f229230b7d7132668a0e1e7bb93987150cc221497e260c6b6a4ecf9d90  SA-MP-Plus-Setup.exe
+038ed7630ec9150b68b6cf2a1a4dea1ca9d2c5bb126f32c3fb42cb48ac44a2ba  samp-launcher.exe
+bd19d4c6a2e0846eba842ab8df77d4be6ec7ab362f6c5d4eb653b9a262488952  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+09041b112961114e34e294c572ae3ad0540d3acd184393ca3f137711fa6f49e0  samp-server-windows-x64.exe
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.25.0 — 2026-12-17 05:03 UTC+3
 
 - **Protokol:** `v27` (`SAMP 0.3DL-R2`)
@@ -335,6 +357,7 @@ de264674f4177e409dbd2ef09eef560cdc98964422689cc38777f41e70d913ec  dxvk.conf
 ```
 
 ---
+
 
 
 
