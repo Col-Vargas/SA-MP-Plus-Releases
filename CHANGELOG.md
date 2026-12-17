@@ -1,5 +1,32 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.25.0 — 2026-12-17 05:03 UTC+3
+
+- **Protokol:** `v27` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `7187861`
+- **GitHub Release:** [v0.25.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.25.0)
+
+### Yama Notları / Patch Notes
+- Asenkron Tokio-ENet Çekirdeği (samp-enet): 2 ms yoklama döngüsü tamamen kaldırıldı; olay güdümlü ve iptal güvenli (cancel-safe) HostCore, 5 katmanlı QoS TX zamanlayıcısı, BinaryHeap zamanlayıcı çarkı, jenerasyonel PeerId, monoton Reputation/Cookies ve kilitsiz yerel engelleme önbelleği eklendi.
+- Asenkron Sunucu Ağ Katmanı (samp-server): Tek iş parçacıklı current_thread Tokio ağ çalışma zamanı, olay güdümlü ENet/SMP2 aktörü, bağlantı başına 2 işletim sistemi iş parçacığı yerine hafif asenkron TCP görevleri, kilitsiz QuerySnapshot, 64 MiB LRU aralıklı dünya dışı 0.3DL artwork okuyucusu ve temiz kapatma (run_until) getirildi.
+- Tek İş Parçacıklı İstemci Aktörü (samp-client / 32-bit sampplus.dll): 4 ağ iş parçacığı tek 512 KiB asenkron Tokio aktöründe birleştirildi; mezar taşsız iki şeritli ClientInbox (2.5 ms / 1.5 ms kare bütçesi), çevrimdışı Alt+Tab yanlış atma koruması, ayrı iş parçacığında akan .part + artımlı SHA-256 0.3DL önbelleği ve 300 ms sınırlı /q & CGame::Shutdown kapanışı eklendi.
+- Protokol v27 (SAMP 0.3DL-R2): 4 kanallı ENet QoS (Kontrol/Senkron/Çatışma/Bulk Artwork), ikili 0x0B ArtworkChunk (~4x daha küçük, 8192 B parça / 32 KiB pencere) ve 0x0C kayıpsız PlayerMarkers, TCP ServerClose (C-47 atma/kopma eşitlemesi), 100+ oyuncu için sayfalı Welcome + PlayerRosterChunk ve periyodik toplu PlayerStatsBatch eklendi.
+- Kararlılık Düzeltmeleri: C-34, C-35, C-44, C-47 ve C-56 (diyalog yanıt sıralaması) çözüldü; CI protokol sürüm ayrıştırıcısı düzeltildi.
+
+### SHA-256 Doğrulama Özetleri
+```text
+7f6b7ce6519fbc00dbc89e8378f4b25dbf19dd8cf33c83d1565fcbf4fa62ad86  SA-MP-Plus-Setup.exe
+10899b7bd740c2c62138337b38a69608f2665c2f3c9b40573db387bb12b07cf2  samp-launcher.exe
+b48b7a4d54cfca6cb452068ddb224a4164faf7bed7531ca6a86e001459f32c7e  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+fecb0c3e24c01a6c379af6030283cca2308396d51e2713e011a61e25099c46b1  samp-server-windows-x64.exe
+fa2bcda5ef460e2d5bfee11629987bb60b8706f15397612baafa76c692647565  samp-server-linux-x64
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.24.1 — 2026-12-16 05:29 UTC+3
 
 - **Protokol:** `v26` (`SAMP 0.3DL-R2`)
