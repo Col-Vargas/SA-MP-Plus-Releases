@@ -1,8 +1,8 @@
 {
-  "tag": "v0.27.0",
-  "version": "0.27.0",
-  "protocol": 31,
-  "date": "2026-12-17 21:18 UTC+3",
-  "source_commit": "87a75e7",
-  "release_url": "https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.27.0"
+  "tag": "v0.28.0",
+  "version": "0.28.0",
+  "protocol": 32,
+  "date": "2026-12-18 01:58 UTC+3",
+  "source_commit": "c4f8233",
+  "release_url": "https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.28.0"
 }

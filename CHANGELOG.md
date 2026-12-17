@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.28.0 — 2026-12-18 01:58 UTC+3
+
+- **Protokol:** `v32` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `c4f8233`
+- **GitHub Release:** [v0.28.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.28.0)
+
+### Yama Notları / Patch Notes
+- Sürüm 0.28.0 — Dövüş, Yakın Dövüş, Dipçik, Silah Nişanı & Tam Animasyon Senkronizasyonu (Protokol v32) (`c4f8233`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+9f976ddf254cd0f54ec823c279e8310fa25beaac4be2f6799ea45809ccfedac6  SA-MP-Plus-Setup.exe
+ad5939931f24f95044cee25de5e7747a2b4cc114d9dc0f0e6f6a15af5f4ecad6  samp-launcher.exe
+aeb09d7dc54ef2a076cef937f9291cf2ef39c3aea6a26b77d004a3d54732fe83  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+48b149ffec775916ec9517dff979bdaa4bf214403fe86f28d0699737dc27d781  samp-server-windows-x64.exe
+11917e21bf93ccaac9d47bb056bdfda9cf855b7b29b6637fb5f911ed0d3edaa9  samp-server-linux-x64
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.27.0 — 2026-12-17 21:18 UTC+3
 
 - **Protokol:** `v31` (`SAMP 0.3DL-R2`)
