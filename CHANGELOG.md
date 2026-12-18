@@ -1,5 +1,29 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.29.0 — 2026-12-18 06:06 UTC+3
+
+- **Protokol:** `v33` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `128bd4a`
+- **GitHub Release:** [v0.29.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.29.0)
+
+### Yama Notları / Patch Notes
+- Zesty HP oynanıyor: spawn çökmesi giderildi, 7014 streamer objesi gidiyor (`128bd4a`)
+- Silahla ölen oyuncu iki kez ölmüyor; ölüm kamerasında objeler kaybolmuyor (`0587da6`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+295f2c44a9b6da17bd48e685498386db5cbdba8bca59c12e865524d06442255f  SA-MP-Plus-Setup.exe
+9d43517f688cc9967e988eabf3231e781f84e954329e1bc7d3dddc05ea86c998  samp-launcher.exe
+dfe839e9d439b290e44a864ba8a25a637dc1dc40d32942f12e8002b6afa75f37  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+0b545fb96fdc73893530dc359394a331fe4b25a640edf990951dc1d1c2063e4d  samp-server-windows-x64.exe
+1dde01e3e028b66d49916f1a7a75686a1b7411cc893d1ade357723ae970671f1  samp-server-linux-x64
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.29.0 — 2026-12-18 05:30 UTC+3
 
 - **Protokol:** `v33` (`SAMP 0.3DL-R2`)
