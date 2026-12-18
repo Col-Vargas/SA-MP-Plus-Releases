@@ -1,5 +1,39 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.29.0 — 2026-12-18 04:47 UTC+3
+
+- **Protokol:** `v33` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `128c8ea`
+- **GitHub Release:** [v0.29.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.29.0)
+
+### Yama Notları / Patch Notes
+- Sürüm 0.29.0 (`128c8ea`)
+- script_rpc: hava/saat tutma tipi sadeleştirildi (clippy type_complexity) (`516de5e`)
+- RCON eklendi: sunucu konsolu ve oyunda /rcon (`a01b32d`)
+- Dürbünlü sniper atışı herkeste görünüyor: mermi senkronuna eklendi (`733653f`)
+- Başka skinler öldükten sonra CJ gibi yürümüyor; UsePlayerPedAnims çalışıyor (`8c82fdd`)
+- Silah değiştirince şarjörün dolması Pawn'dan kapatılabiliyor (`4ff2b52`)
+- Yüksek FPS'te tırmanınca ölme: yakın tutunma hızı 0.2 ile sınırlandı (`1a69905`)
+- Hava ve saat ölümden sonra değişmiyor: her karede tutuluyor (`2b71437`)
+- Ölüm orijinal gibi: sunucu öldürünce ölüm sahnesi, sohbet açık kalıyor (`4e83735`)
+- CRITICAL C-63: araç çizilmeme sorununun bir nedeni bulundu ve düzeltildi (`d4313de`)
+- Test botları ve ekrana dokunmayan GTA otomatik testi (`63ee7db`)
+- Araç ve oyuncu akışı orijinal gibi: uzaklaşan araç geri dönünce görünüyor (protokol 33) (`b53b9d8`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+6b1189140e6bf0146995de72230ee94a5c26184e9103a11f4630f2c971c27ce6  SA-MP-Plus-Setup.exe
+c20da4d03260badb151616dae8f8ccd82dcb996f8a199eea00c74241dbd88997  samp-launcher.exe
+c0d76a55e313a43e02e6f851645189efdcc970a3c1dff028c4134ba8602bd721  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+686f2b710cf775c7d3d04676afab7255eec8f88d9230124f315a2606ad72c563  samp-server-windows-x64.exe
+d4b3d05c5488a4e6230c9c766599909e24a5e054abaf026e6d0e070f69926310  samp-server-linux-x64
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.28.0 — 2026-12-18 01:58 UTC+3
 
 - **Protokol:** `v32` (`SAMP 0.3DL-R2`)
