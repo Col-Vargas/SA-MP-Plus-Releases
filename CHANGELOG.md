@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-20 00:36 UTC+3
+
+- **Protokol:** `v37` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `5a6d9e8`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- GetPlayerAnimationIndex ve GetAnimationName gerçek veriyle çalışıyor (`5a6d9e8`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+b45b98a4e2878ef225ad35a6463a12ac6b7bc23b908e6c98fe54477eae0ec63d  SA-MP-Plus-Setup.exe
+2efbfc59b4f068632113862861b1351c526761233e330660766f8fa26eef89a8  samp-launcher.exe
+3bcb153960f9fcbc5a2f4411136edbe4ebd45a781d3bdec3b8a52f37e02a421c  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+451b0a99f1ec781f28924219e6eec457c10485984ae405ce8538bbcbe1320a1e  samp-server-windows-x64.exe
+94751aa67f79e50505d8a59aed40a4b432e885b14026ad23fc4e6ff46c780159  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 00:19 UTC+3
 
 - **Protokol:** `v37` (`SAMP 0.3DL-R2`)
