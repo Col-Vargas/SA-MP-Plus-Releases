@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.31.0 — 2026-12-19 04:36 UTC+3
+
+- **Protokol:** `v34` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `4595fd9`
+- **GitHub Release:** [v0.31.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.31.0)
+
+### Yama Notları / Patch Notes
+- CI kırmızısının sebebi belgelendi; push öncesi stable clippy kuralı (`4595fd9`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+e578ca3add4a80bee5bdf3c2e830707ca82ef18f33236dd08e82306cc63019da  SA-MP-Plus-Setup.exe
+cb0bcff9b13c3c2fac68339d11e73fe649583528c2f9446a2aaedb9a95cb7c22  samp-launcher.exe
+49d1291f68db8820482ae70ab0a710331a8fd660d0f751d3074c05290f530f8d  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+73da70f9a39478241a71bffac956f989957de8b56a3c6710d25ca1372ef5c2fa  samp-server-windows-x64.exe
+2fd3b885e59189486db6bf671f17c675ceba27a2156d8eb92d150d3015856ac4  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.31.0 — 2026-12-19 04:23 UTC+3
 
 - **Protokol:** `v34` (`SAMP 0.3DL-R2`)
