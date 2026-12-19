@@ -61,3 +61,7 @@ idle_animations 0
 show_name_tags 1
 name_tag_distance 70.0
 name_tag_los 1
+
+# Optional server banner photo shown in the SA-MP+ modern launcher list when
+# a player selects this server (PNG/JPEG/GIF/BMP, http:// or https://, max 255 bytes).
+# banner https://cdn.example.com/banners/my-server.png

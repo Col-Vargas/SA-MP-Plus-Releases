@@ -1,5 +1,29 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.31.0 — 2026-12-19 04:23 UTC+3
+
+- **Protokol:** `v34` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `fdb1e5a`
+- **GitHub Release:** [v0.31.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.31.0)
+
+### Yama Notları / Patch Notes
+- Sürüm 0.31.0 (Protokol v34): Saf Rust Project2DFX, Sunucu Far-LOD Harita Görünürlüğü ve 17 Pawn Native (`fdb1e5a`)
+- CI clippy düzeltmeleri, launcher banner rozetleri ve ölüm/ping iyileştirmeleri (`edd4e49`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+8fbfb5383495318bd65896adcd1c495c71ffdf074da8f71ca3b722db90625a59  SA-MP-Plus-Setup.exe
+873edef6b82e7c4e5aa6247b66f03eace66b4ca22081a48f7921528e3e872590  samp-launcher.exe
+33649275c033c56cc4fbfb0f3661a06c7aba051981e2d8bf7c3705c7a59642fe  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+17e3ee33c2ddb7b2ddd6d3452b388c0d2444ddd84b3fdd8a6377245c3f215b77  samp-server-windows-x64.exe
+2fd3b885e59189486db6bf671f17c675ceba27a2156d8eb92d150d3015856ac4  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.30.0 — 2026-12-19 02:55 UTC+3
 
 - **Protokol:** `v33` (`SAMP 0.3DL-R2`)
