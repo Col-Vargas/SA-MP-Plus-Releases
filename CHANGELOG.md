@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.31.0 — 2026-12-19 22:01 UTC+3
+
+- **Protokol:** `v35` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `3f9bf04`
+- **GitHub Release:** [v0.31.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.31.0)
+
+### Yama Notları / Patch Notes
+- Can 100 sınırı kalktı, SpawnPlayer tüm oyunculara ulaşıyor, killfeed orijinal gibi (`3f9bf04`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+f670195eea5aac6142da173e81dacaec383315b975e7f9026032d4c9774c756e  SA-MP-Plus-Setup.exe
+726934e335cc4ce93a75fdc92a1ff773aec79bd536ebc6fa8a6105484a22c56b  samp-launcher.exe
+807ac5de7bc7fd56d1c85e7f9a64a3b9e71d0b663b694a1049956b1522814c14  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+4dc10656fa9b045bca674ab6c082b04759d42dfe37beb3c71035547f1b89b998  samp-server-windows-x64.exe
+fc2b0bde71ceb15ce5fd1759ff81b777be0b2a87cd3abeeedd1ce1123eceebba  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.31.0 — 2026-12-19 19:52 UTC+3
 
 - **Protokol:** `v35` (`SAMP 0.3DL-R2`)
