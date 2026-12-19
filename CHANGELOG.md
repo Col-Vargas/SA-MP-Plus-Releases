@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-19 23:26 UTC+3
+
+- **Protokol:** `v36` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `caedbbb`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- Sürüm 0.32.0: textdraw model önizlemeleri (font 5) ve silahla ölümde oyun modu kuralları (`caedbbb`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+5d3f68777c5ff338ebbdd200310627a3772527c8e92ea4b34cd048ee6bfef8db  SA-MP-Plus-Setup.exe
+57355701b8881d12305843dfac5c8b599817526aeb3c32ee950e1251f746b25c  samp-launcher.exe
+99445ba52fd01dd0505df87878f117b59101c021b6c5275b2dca7ece44d6bbb8  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+d7b538e6853136912d9094376a963d49baca9c2a580203ea58b2d13285bcbf37  samp-server-windows-x64.exe
+fcb733cc960b54ff1c6228d09b16b81f9464d3e6ad48b09952df6909f00c94f8  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.31.0 — 2026-12-19 22:42 UTC+3
 
 - **Protokol:** `v36` (`SAMP 0.3DL-R2`)
