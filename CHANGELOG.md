@@ -1,5 +1,34 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.30.0 — 2026-12-19 02:55 UTC+3
+
+- **Protokol:** `v33` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `9a628ad`
+- **GitHub Release:** [v0.30.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.30.0)
+
+### Yama Notları / Patch Notes
+- Sürüm 0.30.0 (`9a628ad`)
+- CRITICAL C-67: yoldaki sekme karakteri düzeltildi (`7d64807`)
+- Test aracı genişletildi; CRITICAL C-67 (`4db1afc`)
+- Radardaki tek oyunculu stadyum simgeleri kaldırıldı (`6723388`)
+- Objeler bağlanırken geliyor; sınıf seçimi ve spawn büyük haritalarda çalışıyor (`fa592f5`)
+- Textdraw'lar orijinal SA-MP gibi GTA'nın fontu ve dokularıyla çiziliyor (`3fb2ffa`)
+- Sohbet, diyalog ve textdraw metinleri orijinal gibi gösteriliyor (`fef8eb3`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+f6b2566a70c0ee1ca8dc7013b2352356ec9fe0d6d278c09afd27f47434042eeb  SA-MP-Plus-Setup.exe
+5ddec1c3881732db10ef72ab7571b9c1a057bca4255bb6dee948a4c68074ed70  samp-launcher.exe
+3e61e62d8e44de52a6f9f89a525260f69267b53b28185b51e524e436cf019254  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+e592815183ee2ef342b778f9eb298d87ad430b61014d12e0ee65945e1886afd3  samp-server-windows-x64.exe
+4c451c09a4366837d65283897402b10d015e1aa7cf6a40162e0454afe9ae1f62  samp-server-linux-x64
+4902fa7ceea40792c4c126a16a16b7e414866b67836faaa3bdd87f1f916c80df  server.cfg.example
+```
+
+---
+
 ## v0.29.0 — 2026-12-18 06:06 UTC+3
 
 - **Protokol:** `v33` (`SAMP 0.3DL-R2`)
