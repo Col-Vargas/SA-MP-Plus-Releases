@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-20 05:40 UTC+3
+
+- **Protokol:** `v38` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `5b7c71d`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- Project2DFX: tam ekrana dönüşen zemin ışık havuzları kapatıldı, korona sınırı 8192 (`5b7c71d`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+f717efecc305c7e71038f8c073defec5096caf3c3bbac51fa44de884e16a6a9e  SA-MP-Plus-Setup.exe
+b535bc517cbce999256cf9b22281db5400ba3125dafead8e7222779d899b7723  samp-launcher.exe
+b1250a83df65d6d4b73e7d1fe4e9c18597364f085fbf329badd4d1d78e596eea  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+4b5783af92906eec55a990351020de97a4778379294cd11e4ce32f89ed68c5ff  samp-server-windows-x64.exe
+5da671186b67a410cea16c017e556a779f6d3159f397c9f022f9b5edb187fe32  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 05:31 UTC+3
 
 - **Protokol:** `v38` (`SAMP 0.3DL-R2`)
