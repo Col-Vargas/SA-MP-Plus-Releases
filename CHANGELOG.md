@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-20 03:58 UTC+3
+
+- **Protokol:** `v37` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `4694338`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- Araca bağlı objeler GTA'nın kendi bağlamasıyla, görünür liste taşması düzeltildi (`4694338`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+07d65c2c09e31427c61f97ed8c3600f073fbd26fa46872f8018ec6da3a149db9  SA-MP-Plus-Setup.exe
+1de78667d7c9a3146878213344788729aa51095835cf8462abb41220ff73a236  samp-launcher.exe
+a5da15629a893904e950678da8d155e3008024de5e97802d0c20f052285c62be  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+9a76ebd5d30d322525b18d6156d231004e7230f0026b0f8f8d75a5baa227a91a  samp-server-windows-x64.exe
+e568bfed62bcd03639abba103e5ec94696fd0a7c65a883bba004b9e397bbbd5c  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 03:30 UTC+3
 
 - **Protokol:** `v37` (`SAMP 0.3DL-R2`)
