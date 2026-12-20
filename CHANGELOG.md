@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-20 05:25 UTC+3
+
+- **Protokol:** `v38` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `0c41766`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- Project2DFX görüş mesafesi upstream gibi: sis rampası kaymıyor, sahne sislenmiyor (`0c41766`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+9bea101bd87d371cf65f8171bb270ead62b0302a5ed7d9adb73ec7244c56a5ad  SA-MP-Plus-Setup.exe
+4fff1bf50a7845f3bf59a7e258cafc396f2601662f3aa3b4d6cb965392777fa1  samp-launcher.exe
+591283f337b9ce80423ab5663f503644332689906a4f0beba5d112f703994466  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+c2eabfb56aa3182855e0a024230bd10b71b86871b0aac509ec3b221e4367cb3a  samp-server-windows-x64.exe
+5da671186b67a410cea16c017e556a779f6d3159f397c9f022f9b5edb187fe32  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 04:54 UTC+3
 
 - **Protokol:** `v38` (`SAMP 0.3DL-R2`)
