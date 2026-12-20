@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-20 04:28 UTC+3
+
+- **Protokol:** `v38` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `36b068e`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- İnteriorlardaki singleplayer dükkân scripti durduruldu, DisableInteriorEnterExits çalışıyor (`36b068e`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+6150f6452c210d642e5966f467385a84bf36c3a0fc6dfb8f9c750b3c1c8fc1eb  SA-MP-Plus-Setup.exe
+10893b46c4530131f2473a34e2efc38de9f78704ee9923b4c223d12892b0f668  samp-launcher.exe
+a73167f2560afd1e09e74ea5fa26be0529ef354f7b0de46cea3f1fe0cb5c7628  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+a8b2e7e17736d2584bd9c7ba6d001a9bc40e216fd658d690f55a4827fd2714a8  samp-server-windows-x64.exe
+5da671186b67a410cea16c017e556a779f6d3159f397c9f022f9b5edb187fe32  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 03:58 UTC+3
 
 - **Protokol:** `v37` (`SAMP 0.3DL-R2`)
