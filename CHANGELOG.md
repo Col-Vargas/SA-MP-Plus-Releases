@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-20 04:54 UTC+3
+
+- **Protokol:** `v38` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `5010d1c`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- Project2DFX: stok lambalara ikinci nokta ışığı ve uzak yıldız korona kaldırıldı (`5010d1c`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+1ac39cf15cd1fb9ea066c4d8d1a91982e9251f2cefa586ee63187d84bb1734d2  SA-MP-Plus-Setup.exe
+97f12651a34595fd5ddac37e8d4c469d8a48d8f9ccf5346dbaaf86aa928e05a3  samp-launcher.exe
+a50072cbe405ae2a0936be1bd5331fd500c7dddcf46621a0d60934e8813de3a5  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+36676877f0fa36c0abb66383ef7a315652c5c956410d478769bc40814dc808ba  samp-server-windows-x64.exe
+5da671186b67a410cea16c017e556a779f6d3159f397c9f022f9b5edb187fe32  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 04:28 UTC+3
 
 - **Protokol:** `v38` (`SAMP 0.3DL-R2`)
