@@ -1,5 +1,29 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-20 20:02 UTC+3
+
+- **Protokol:** `v38` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `78c5020`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- Başlatıcıyı Soft Ember temasıyla yenile ve yarı saydam sunucu afişi boru hattını düzelt (`78c5020`)
+- Sunucu banner yapılandırması ayrıştırmasını güçlendir ve --banner seçeneğini ekle (`3d47af4`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+98187bb67068cfa7c70ec06b0657673efa93640af282d5bdff065d27e62b7094  SA-MP-Plus-Setup.exe
+cbfbef6e551df65e5a85ceb41a55a50aa358184367aad099f2d4466e3856d187  samp-launcher.exe
+f7b44c568b7bb5954393195052b2915a84d24b904efb6290f277162363bed3eb  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+c9f5b3e72436a10dbd08fe45a775020c6686ff7dbdad6a5905196bb81b8d7fd6  samp-server-windows-x64.exe
+92cf39e0fde7e3f6d5840b4cf28ae175a0f101247f7f154fc35d7b9df02732a1  samp-server-linux-x64
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 05:40 UTC+3
 
 - **Protokol:** `v38` (`SAMP 0.3DL-R2`)
