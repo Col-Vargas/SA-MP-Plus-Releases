@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-20 03:30 UTC+3
+
+- **Protokol:** `v37` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `b03ac9d`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- Araç anlık görüntüsü kare sınırını aşmıyor (`b03ac9d`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+ab551428d0ca9400cd6bc6c4d5174a80defd34e7ba43374afd8f2f557107ecc3  SA-MP-Plus-Setup.exe
+4cb5ff649ff2a8465518bdaf65c5e535756491f1ff3879780a72008cecb7ae87  samp-launcher.exe
+7537ca8910316610ff7520cd5cb6de47096476857e79b9abc96038bb34177fef  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+cea6abf1e91bcb2a01006bc41e0f0af78a7a5661c866ab52887dbedcd7acca7f  samp-server-windows-x64.exe
+e568bfed62bcd03639abba103e5ec94696fd0a7c65a883bba004b9e397bbbd5c  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 03:20 UTC+3
 
 - **Protokol:** `v37` (`SAMP 0.3DL-R2`)
