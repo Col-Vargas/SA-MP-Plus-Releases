@@ -1,5 +1,29 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-20 03:06 UTC+3
+
+- **Protokol:** `v37` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `822a54a`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- SetVehicleNumberPlate orijinal gibi çalışıyor (`822a54a`)
+- Animasyon indeksini kendi kütüphanesiyle sınırla (`5724c72`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+ed0a437fb40384628147abd6549a0026f981e011d369c469c6f6ad829d5d66bf  SA-MP-Plus-Setup.exe
+a65eea6f22b254594c5b4e1bc7a97e7929794bbecefdebab7cc1fb75ee9d8d4f  samp-launcher.exe
+471bccd799534aa285653c5e98ec60631910ef8c251c5a55aed67a2447062c01  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+0c418cd009c39b5a5230568ea245eed3b6f891197982a257810b1e31ec975a08  samp-server-windows-x64.exe
+42eadd7db96750f68ceee05f7bdc2c590ad839eefb1a91a7ba7890525af86cbd  samp-server-linux-x64
+6fc5584350ced91c3676053499484f45940041d6867cb4dacf70481bb82d22fa  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 00:36 UTC+3
 
 - **Protokol:** `v37` (`SAMP 0.3DL-R2`)
