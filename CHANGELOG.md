@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.34.0 — 2026-12-21 22:34 UTC+3
+
+- **Protokol:** `v41` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `38d6f1c`
+- **GitHub Release:** [v0.34.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.34.0)
+
+### Yama Notları / Patch Notes
+- HUD yanıp sönmesi, iki scriptin obje karışması, iç mekan objeleri (protokol 41) (`38d6f1c`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+e447ccc3cb721e32c9b3f9a6bdc01df4da72304ac8ccbb3b8a06f507626b5b1b  SA-MP-Plus-Setup.exe
+e584c3ec81341904d11ac1ae8c9d8ecd26b1a4c6602959a960544ca7d76e05d1  samp-launcher.exe
+4e1050d74ca96da49ec378657b7c5afeaf83a0d362d295e8113771c679212e60  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+b8db870b2911b63abbb8aacc042e22c713333e71f917e7e50b67cd423e495912  samp-server-windows-x64.exe
+7491ca2af5883e131678c1fe9d2c6901df63cd083de92ad77f5b56cbeb9ac535  samp-server-linux-x64
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.34.0 — 2026-12-21 18:35 UTC+3
 
 - **Protokol:** `v40` (`SAMP 0.3DL-R2`)
