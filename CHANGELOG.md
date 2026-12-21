@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.35.0 — 2026-12-22 00:23 UTC+3
+
+- **Protokol:** `v42` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `97b33c6`
+- **GitHub Release:** [v0.35.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.35.0)
+
+### Yama Notları / Patch Notes
+- Orijinal SA-MP sunucularında .asi modları yüklenir: vorbisFile yönlendiricisi ASI Loader'ın yerini alıyordu, safe.asi hiç başlamıyordu (C-77) (`97b33c6`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+0b805a026daa371db4ebe92144188d83557e3e1b401c754b1ea2dc8cadbc4d6d  SA-MP-Plus-Setup.exe
+ec50612982c7ff9c88e486520055118d236c1546b435f90158fdaa42e79ec92a  samp-launcher.exe
+5ed4fb7d6c72cc3a5fcb43050289fb46c6e759e76ee1ce19740ab1dcd5520dc0  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+c15cfef35afe3428dfbc3a4170f82a768395ef03f71f6ba01eb57bf6c0f4b8e4  samp-server-windows-x64.exe
+9c2e5cc5f6b37b31b9b0624b9ce82cfd8e4bf7ea4b7df5ec3bd7708b576ae4a5  samp-server-linux-x64
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.35.0 — 2026-12-21 23:46 UTC+3
 
 - **Protokol:** `v42` (`SAMP 0.3DL-R2`)
