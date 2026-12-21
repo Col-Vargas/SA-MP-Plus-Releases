@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.34.0 — 2026-12-21 17:43 UTC+3
+
+- **Protokol:** `v40` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `ebb2dd3`
+- **GitHub Release:** [v0.34.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.34.0)
+
+### Yama Notları / Patch Notes
+- Obje materyalleri obje başına, obje akışı native'leri, etiketler orijinal gibi (protokol 40) (`ebb2dd3`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+5c4b22ab87864dcaadd8613690aa37810baea6e76d18f3741f566b7d55127fea  SA-MP-Plus-Setup.exe
+3ecaeb2aeb14d78d05414e4c985453f58985f56308b7400cc9b7416b740aace8  samp-launcher.exe
+198cb938c5c1bc6df38d35391f336e999e2acb6991503041d36c17ebc4d6c15f  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+fa7df9f5812d9075b6fcef127c24c18ba32de159a69158f7d56f856ba0506c6b  samp-server-windows-x64.exe
+256e11d199ab8088feac5f7ee0bab30a01b69b6c952300ed608555eefdcbc1a6  samp-server-linux-x64
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.33.0 — 2026-12-21 05:47 UTC+3
 
 - **Protokol:** `v39` (`SAMP 0.3DL-R2`)
