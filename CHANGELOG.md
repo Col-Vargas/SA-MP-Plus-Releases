@@ -1,5 +1,31 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.0 — 2026-12-21 03:02 UTC+3
+
+- **Protokol:** `v38` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `6ba7f57`
+- **GitHub Release:** [v0.32.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.0)
+
+### Yama Notları / Patch Notes
+- CRITICAL F-2026-12-21a: Project2DFX mesafe ve X/Y harita gitgel kök nedenleri ve düzeltmeleri işlendi (`6ba7f57`)
+- Project2DFX X/Y frustum kirpma, el degistirme anahtari ve tanilama sayaclarini duzelt (`bf9d874`)
+- Project2DFX: normal detay mesafesi sınırı, akış korumalı LOD ön yükleme ve tam 3B-2B görüş konisi (`38734e2`)
+- Çizici liste sınırlarını genişlet, taşma korumalarını ve alfa listesi kapasitelerini ekle (`71b7017`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+7ff7d7ec22f160d773f4bfa70244388f3f518adc8ddb5c2876af3478f3b53ca4  SA-MP-Plus-Setup.exe
+eca16f4aede61b55601d4119a98f597967426e880e020b0b7bda2ce84e43b15d  samp-launcher.exe
+375a06b7aace7c7c53d0406f312e7483021f458deb6e2f5a3a2428e1eb0eaea0  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+0afd92f57d72e314211a79ca6eba2d472e2a434144cb46b2d722898603683937  samp-server-windows-x64.exe
+92cf39e0fde7e3f6d5840b4cf28ae175a0f101247f7f154fc35d7b9df02732a1  samp-server-linux-x64
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-20 20:02 UTC+3
 
 - **Protokol:** `v38` (`SAMP 0.3DL-R2`)
