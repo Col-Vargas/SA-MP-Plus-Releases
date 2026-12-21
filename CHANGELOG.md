@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.32.1 — 2026-12-21 04:26 UTC+3
+
+- **Protokol:** `v38` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `78cf10e`
+- **GitHub Release:** [v0.32.1](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.32.1)
+
+### Yama Notları / Patch Notes
+- Project2DFX v0.32.1: ObjectDistance/IPL paritesi, TimeCycle geri yükleme ve korona taşması düzeltmesi (`78cf10e`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+341eefe6393cac55dc0b0bf4b467280df366227266bdd90759220da093312738  SA-MP-Plus-Setup.exe
+5cf9d67d09a3ef50bbb7dfe8cd779786ec0534a8ced778bc9f9d1b204ed3d943  samp-launcher.exe
+b3174a8a7983816f950189d1a498d472258deb6317c60d3304a15032515d4fdb  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+1b2f07d5d5506a1a880390638710967a9787c345f56cf136dafcbeddab7e63c7  samp-server-windows-x64.exe
+443f7c1d25dcabaeb5a9654d230c309575d941f42a8b73f819ba1fa41d283e8f  samp-server-linux-x64
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.32.0 — 2026-12-21 03:02 UTC+3
 
 - **Protokol:** `v38` (`SAMP 0.3DL-R2`)
