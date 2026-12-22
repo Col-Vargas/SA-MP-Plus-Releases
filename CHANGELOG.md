@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.37.0 — 2026-12-22 18:25 UTC+3
+
+- **Protokol:** `v42` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `d852cce`
+- **GitHub Release:** [v0.37.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.37.0)
+
+### Yama Notları / Patch Notes
+- 2DFX kare maliyeti: lamba kaydı, projektörler ve ışık havuzları hızlandı; sürüm 0.37.0 (`d852cce`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+722bdf66613d987746f5bd6a0e14fe14576eae2b1699f13634cb13a5f377b006  SA-MP-Plus-Setup.exe
+7ffb92a0d287d6e2e325b7a291fcd1f3255c71a36899dca29e39d2f54352f10b  samp-launcher.exe
+4e6b04de5fb88d79657d6e1127cc6a45a8be27cc00d9df721e93ff9c90867e9d  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+c32225d44309396a46358ddbf2d6d7149af0ef86415b31c44ec091bb426b1b55  samp-server-windows-x64.exe
+86d216c5127a6bd2e3917c224401571ed2cce461785c8ad140996e9c49060f7e  samp-server-linux-x64
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.36.0 — 2026-12-22 00:48 UTC+3
 
 - **Protokol:** `v42` (`SAMP 0.3DL-R2`)
