@@ -1,5 +1,28 @@
 # SA-MP+ Sürüm Geçmişi ve Yama Notları
 
+## v0.38.0 — 2026-12-22 19:41 UTC+3
+
+- **Protokol:** `v42` (`SAMP 0.3DL-R2`)
+- **Kaynak Commit:** `88d56ba`
+- **GitHub Release:** [v0.38.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.38.0)
+
+### Yama Notları / Patch Notes
+- 2DFX: zemin izleri geri geldi, Gelişmiş FPS iyileştirmesi, sürüm 0.38.0 (`88d56ba`)
+
+### SHA-256 Doğrulama Özetleri
+```text
+312820eb74a8587a2f78ed04be7305ade038398136e17a5ea74e002459bce807  SA-MP-Plus-Setup.exe
+2126f221bc1365e995a67ea64f864b5c8e799e2b49ffbcc7afc049b9dbf45899  samp-launcher.exe
+964154a8a7315554fad6ad4d8ed859c53cbae77237894007d7dcc92e1f04a0b2  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+5d313d4fa848d2859072c5c0074e2620b89ec1eae276d613695ef888a0529214  samp-server-windows-x64.exe
+35a5daa422f36dc9998eee476451017d05bdda246a9ea3d1e3062b026cd6084b  samp-server-linux-x64
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.37.0 — 2026-12-22 18:25 UTC+3
 
 - **Protokol:** `v42` (`SAMP 0.3DL-R2`)
