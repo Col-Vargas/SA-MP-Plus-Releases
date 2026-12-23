@@ -1,5 +1,34 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.40.1 — 2026-12-23 02:53 UTC+3
+
+- **Date:** 2026-12-23 02:53 UTC+3
+- **Protocol:** `v43` (`SAMP 0.3DL-R2`)
+- **Source commit:** `f68c57e`
+- **GitHub Release:** [v0.40.1](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.40.1)
+
+### Patch Notes
+- Server-side hit registration: a gun hit counts only for a bullet the server accepted.
+- The server console follows the original SA-MP layout and writes server_log.txt.
+- New server packages: samp-server-windows-x64.zip and samp-server-linux-x64.tar.gz, with the SA-MP server folder layout, the include files, the Pawn compiler (Windows) and a new freeroam gamemode.
+- Fixed: PutPlayerInVehicle right after CreateVehicle did not seat the player.
+
+### SHA-256 Checksums
+```text
+2525984303d9d987ed534a89977355b9d0302581028639185ef9fa51ceb0bbe1  SA-MP-Plus-Setup.exe
+671d8d8b870fc4c6741531c70bee949108087ee6afc718946e6f862fb0fad24d  samp-launcher.exe
+9a932a6a87764507202c42ad0331e578f8c4921b80445f2268c97560a1262d5b  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+114c21e83a3470c005afc6bc58664c4d9b6c26a6180b59a3045a55dbd0a3716b  samp-server-windows-x64.exe
+519e2f9e44d79c05ac5d806a4a7943ee80124a362188e925e0b1499ef64ecbd5  samp-server-windows-x64.zip
+850d68426f635f4f59c70484427c3c29a53d36f73ae8528d1ddcea7a272136a6  samp-server-linux-x64
+5cfcbc5c6d8921c8fac387df0f84252172725d93ab06f6ed6704fa0b9bad3f22  samp-server-linux-x64.tar.gz
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.40.1 — 2026-12-23 00:44 UTC+3
 
 - **Date:** 2026-12-23 00:44 UTC+3
