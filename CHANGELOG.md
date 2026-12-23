@@ -1,5 +1,44 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.40.4 — 2026-12-24 02:37 UTC+3
+
+- **Date:** 2026-12-24 02:37 UTC+3
+- **Protocol:** `v45` (`SAMP 0.3DL-R2`)
+- **Source commit:** `9c6b68e`
+- **GitHub Release:** [v0.40.4](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.40.4)
+
+### Patch Notes
+- Driving sync: other players' cars are relayed at the original SA-MP rates (every packet within 150 m), so nearby cars no longer trail behind or stutter.
+- Smoother remote cars: drivers send their position every 30 ms, and other players' cars blend corrections gently over GTA's own physics (as in MTA) instead of snapping to each packet.
+- NPC test cars take right turns smoothly (no more snapping through corners) and no longer jump when their route loops.
+- Death sync: a dead player keeps receiving everyone's movement, so other players no longer look frozen or keep shooting on the dead player's screen; the body keeps its nametag.
+- Vehicle damage: shooting an NPC's car damages and blows it up for everyone nearby, and the NPC dies inside the car.
+- Shared fires: molotov, flamethrower, grenade and car fires burn in the same place for everyone, and an extinguisher puts them out for everyone.
+- Climbing: other players climb at the same moment and on the same ledge as on their own screen.
+- Returning from a pause shows everyone at their current position at once.
+- Players, cars, fires and muzzle flashes are visible from much farther away.
+- Fast bikes, boats and aircraft trail less behind on slow connections.
+- Fixed: boarding a boat, or driving a car into deep water, blew up the vehicle.
+- Fixed: a crash when a player was removed from a vehicle that no longer existed.
+- Fixed: a cause of the game freezing while loading.
+- Protocol 45: client and server must both be v0.40.4.
+
+### SHA-256 Checksums
+```text
+e7fb2a83f9f18bbb4d5404c7371ba316dc7e678c5b9f47c6dd018ceba239783e  SA-MP-Plus-Setup.exe
+1e67aebeb10ca224640f2d427bd8fd2c358a3f278cc00b43d26c116acc9a506f  samp-launcher.exe
+95ac0f2e07ea59a869a3c85538be396a94f4484c9b9a0c84e765f4efc7f549ec  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+a51a188e947fb2911fb5cdc15f9871b45182eb1c761fba2dcde95651ebfc0e37  samp-server-windows-x64.exe
+f023277b09b06a2ae56864c057cdd74db8c6b8739d71b6a6a49e1d3e1aa49a7f  samp-server-windows-x64.zip
+718d99e2def6880632d73410d67512942024513650ca334a38c3cec3be7212b4  samp-server-linux-x64
+1be9c7ffe7e7adae8b652ac1d9c2938954e29d8fa5b25969ec5bb03e8b1d1c2e  samp-server-linux-x64.tar.gz
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.40.1 — 2026-12-23 02:53 UTC+3
 
 - **Date:** 2026-12-23 02:53 UTC+3
