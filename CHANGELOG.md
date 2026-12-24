@@ -1,5 +1,35 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.41.1 — 2026-12-25 00:43 UTC+3
+
+- **Date:** 2026-12-25 00:43 UTC+3
+- **Protocol:** `v46` (`SAMP 0.3DL-R2`)
+- **Source commit:** `6d0cd18`
+- **GitHub Release:** [v0.41.1](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.41.1)
+
+### Patch Notes
+- Launcher & Setup languages: full English, German, and Turkish UI support, with a quick language selector on the launcher toolbar and a language prompt in Setup.
+- Server Properties on double-click: classic-style Server Properties dialog with per-server Player Name, smart Server Password lock state, and RCON Password auto-login on connect.
+- Server tabs & LAN discovery: Favorites, public Internet directory, and automatic local network (LAN and localhost) UDP discovery under Hosted are now cleanly separated.
+- Cleaner launcher UI: modernist outline lock icons without text clutter, clean left-aligned Player and Rule lists, an empty Player pane when no players are online, and a smooth minimalist Ping graph.
+- Protocol 46 (unchanged): compatible with v0.41.0 servers.
+
+### SHA-256 Checksums
+```text
+6e525efdf5abca17edb2d8d2312695cc6f970673ae19f64ec38a1ae473462310  SA-MP-Plus-Setup.exe
+99f030ff4cb161a1d45dfeb8ab9e828874c66becfd9d3eab5e2bedaef1d0230c  samp-launcher.exe
+9cc162496fea6a0c40e1040a37dc19487d9d766bcbfe32f1bea1b73c3381a738  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+828bb14faf86f12b524ffcb0894063c50e381c42b4ba3ade3adfcf069bc9691c  samp-server-windows-x64.exe
+337a4d2f0899a60437228bb4258d010186e0d52dfb4bb2a8ac7e18a2f711acae  samp-server-windows-x64.zip
+698ad1a2de652ac523c8461b54028033ad487ae02ae3126a0ed4757b22e71233  samp-server-linux-x64
+69ae0edfc3d4f2b3d84dec1545db8cd23ff6620f6fa3dc171f28cea5a9d1ab86  samp-server-linux-x64.tar.gz
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.41.0 — 2026-12-25 00:32 UTC+3
 
 - **Date:** 2026-12-25 00:32 UTC+3
