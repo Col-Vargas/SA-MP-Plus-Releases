@@ -1,5 +1,39 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.41.2 — 2026-12-25 01:45 UTC+3
+
+- **Date:** 2026-12-25 01:45 UTC+3
+- **Protocol:** `v46` (`SAMP 0.3DL-R2`)
+- **Source commit:** `c0fdbff`
+- **GitHub Release:** [v0.41.2](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.41.2)
+
+### Patch Notes
+- Background: with another program in front, the game is silent, draws nothing, takes no keys or mouse, and leaves your mouse pointer alone. Overlays such as Discord cannot open over it there. Servers see you as away (AFK).
+- Chat: text you typed stays when you close the chat with ESC or a click; only sending or deleting it clears it. The black outline of chat lines is as thin as in the original.
+- Fixed: `F4` followed by dying brings back the class selection, at the class you had.
+- Fixed: `KEY_YES` and `KEY_NO` (`Y`, `N`) reach the server in vehicles too.
+- Fixed: scripts no longer see player states 4 to 6 while a player gets in or out of a car, so car text draws disappear when you leave.
+- Fixed: class selection listed every class twice when a filterscript was loaded.
+- The camera passes through objects attached to vehicles. Loose objects still stop it.
+- Fixed: a new object could hang on a car because an older, destroyed object with the same id was attached to it.
+- Protocol 46 (unchanged): compatible with v0.41.0 servers. Update the server too for the class, state and AFK fixes.
+
+### SHA-256 Checksums
+```text
+9f911fb2999004901726f284e4fe1d178b140839f1b3c2f14cb5bfadc8dc99a7  SA-MP-Plus-Setup.exe
+439646dac697818dd333adcacfa02ab46d0283651db4b07dcaec3e82cc8180ee  samp-launcher.exe
+a96d8a4142a83f332b2c5fc7fd983cd7fdff5686fd387bea1409aa455f53807f  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+91d4ebd36016b8b4015db27a1b1ce325798d8c9ef62abc234cf51e43a0dff84e  samp-server-windows-x64.exe
+49c98dbc5fdc838804bcbeea4da58fccc50c930d46a2170d9ee88e2290077589  samp-server-windows-x64.zip
+d7238e0e066fed308ff448164c2a9ff45b1e03bc1175dfe3a0a12b776e9df0e0  samp-server-linux-x64
+3bc24f681b6d58e11ce4321c65f238d9dc6603375834c157d08be035ef8a3bb1  samp-server-linux-x64.tar.gz
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.41.1 — 2026-12-25 00:43 UTC+3
 
 - **Date:** 2026-12-25 00:43 UTC+3
