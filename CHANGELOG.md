@@ -1,5 +1,36 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.40.5 — 2026-12-24 22:20 UTC+3
+
+- **Date:** 2026-12-24 22:20 UTC+3
+- **Protocol:** `v45` (`SAMP 0.3DL-R2`)
+- **Source commit:** `196b495`
+- **GitHub Release:** [v0.40.5](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.40.5)
+
+### Patch Notes
+- Dialogs now follow original SA-MP: same skin, sizes, positions, colours, hover and pressed buttons, scroll bar, Tab and arrow key focus.
+- Class selection (`<<`, `>>`, `Spawn`), the scoreboard, the chat input box, the chat scroll bar, the F1 help and the model download panel use the original look too.
+- The original skin and mouse cursor are built into the client. A `sampgui.png` or `mouse.png` in your GTA folder still replaces them.
+- Password fields show dots, and long text in an input box scrolls with the cursor.
+- Empty lines in a list dialog no longer make a row, so `listitem` matches original SA-MP.
+- Protocol 45 (unchanged): works with v0.40.4 servers.
+
+### SHA-256 Checksums
+```text
+8fcdc0da913a0cdbc34bdf5c72234e1dead2c286caf3da6e2ac8d821390a1861  SA-MP-Plus-Setup.exe
+38ff6d829a3171d7802e63d9a4ed1eaf4e0e244414f53f220f2b2e1e95dfb694  samp-launcher.exe
+1bdec0632acdf45be9f520df2b319601fa284d9a27f885656be2cd2bc7ea548e  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+2053be95cb1a1d9f2048b59d9cd9e70ae7a89c5d0344dc0d416dd32b8a397199  samp-server-windows-x64.exe
+7b031907e4f78de399c1a8860f9fac7938483a3d7ad52c0e3498515ed4eaa0e4  samp-server-windows-x64.zip
+4bafe32859c137a8e7707bbc2823c7638707cf1f995d2149ff83ca38e20d1f1e  samp-server-linux-x64
+17758b6c4b061b51f41eb1c9fec1a6f7a1eceb182e27779a753559e3ecb700e6  samp-server-linux-x64.tar.gz
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.40.4 — 2026-12-24 02:37 UTC+3
 
 - **Date:** 2026-12-24 02:37 UTC+3
