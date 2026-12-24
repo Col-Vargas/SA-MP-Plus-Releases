@@ -1,5 +1,44 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.41.0 — 2026-12-25 00:32 UTC+3
+
+- **Date:** 2026-12-25 00:32 UTC+3
+- **Protocol:** `v46` (`SAMP 0.3DL-R2`)
+- **Source commit:** `4d4cae8`
+- **GitHub Release:** [v0.41.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.41.0)
+
+### Patch Notes
+- New map renderer: buildings are drawn in large batches instead of one by one. The picture stays the same, and busy places with long view distance run much faster. If your graphics card shows a problem, set `mapbatch=0` in `sa-mp.cfg`.
+- Fixed a small hitch several times a second on servers that remove many buildings, and a waste of CPU time in the game's sound code.
+- Weapon animations: other players hold, aim, fire and reload with their real weapon skill, also while they step sideways.
+- Getting in and out of cars, jacking, bikes and scripted exits play the same animation for everyone, also on slow connections.
+- The game keeps running when its window is in the background. You no longer slide or walk on for other players, and coming back needs no catching up.
+- Players who are away take no damage, and nobody can damage the car they sit in.
+- Fixed: effects volume 0 went back to 75% after leaving the game window.
+- Fixed: the game had no sound when Windows had muted it in the volume mixer.
+- Fixed: respawning reset the weapon skills that a server had set.
+- Fixed: the Discord overlay minimised the game again and again.
+- Flamethrower, spray can, extinguisher and rocket launcher show the same flames and flashes to everyone.
+- Climbing: other players grab, pull up and drop at the same moment as on their own screen.
+- Fixed: a lost packet while joining no longer ends in "Server closed the connection."
+- Protocol 46: client and server must both be v0.41.0.
+
+### SHA-256 Checksums
+```text
+748ffb9841c7c906794a3ec34886af8c164a36d9208497c5bf586e2095354550  SA-MP-Plus-Setup.exe
+a471f024718c323ee0d82a177f084aed1770fcb477eb934dfe9fc14d81c721e2  samp-launcher.exe
+747f1d374f24a1c7b483e61c2b1e8da090eeb7c6fb4a3de07cf06f240488641c  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+a363893dd58b262c0943f9731ef6abdfb650514ea221fc8b799e3d21386f924e  samp-server-windows-x64.exe
+cd672a43019123b0ef577177b7ce6ff774705daf288827788a5aefb0ed6c46eb  samp-server-windows-x64.zip
+9c67e45816c400540e168be7626beb99d03d45c36e96ed1ece3e6a18444f300e  samp-server-linux-x64
+16828ebf66d740502933f58915ca415b556571957d92533dfc479d2df02c8ffd  samp-server-linux-x64.tar.gz
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.40.5 — 2026-12-24 22:20 UTC+3
 
 - **Date:** 2026-12-24 22:20 UTC+3
