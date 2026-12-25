@@ -1,8 +1,8 @@
 {
-  "tag": "v0.41.2",
-  "version": "0.41.2",
+  "tag": "v0.41.3",
+  "version": "0.41.3",
   "protocol": 46,
-  "date": "2026-12-25 01:45 UTC+3",
-  "source_commit": "c0fdbff",
-  "release_url": "https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.41.2"
+  "date": "2026-12-25 03:02 UTC+3",
+  "source_commit": "cec15d7",
+  "release_url": "https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.41.3"
 }

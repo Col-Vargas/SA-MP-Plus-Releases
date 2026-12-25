@@ -1,5 +1,35 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.41.3 — 2026-12-25 03:02 UTC+3
+
+- **Date:** 2026-12-25 03:02 UTC+3
+- **Protocol:** `v46` (`SAMP 0.3DL-R2`)
+- **Source commit:** `cec15d7`
+- **GitHub Release:** [v0.41.3](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.41.3)
+
+### Patch Notes
+- Fixed: a dialog no longer disappears when the script sets the health, shows a game text or spawns the player right after it. Job and command windows at spawn work again.
+- Fixed: `ShowPlayerDialog`, `SetPlayerScore`, `GameTextForPlayer` and `ForceClassSelection` work for any player, not only the one who triggered the callback. The login dialog could stay away on some servers, and rewards or messages for another player were lost.
+- Fixed: `SetPlayerHealth` and `SpawnPlayer` in a loop over several players now reach every player, not only the last one.
+- Fixed: dialogs, chat lines and labels with characters such as `•`, `…` or curly quotes are shown. Dialogs with them were refused before.
+- Protocol 46 (unchanged). This is a server fix: update the server.
+
+### SHA-256 Checksums
+```text
+7e8d9d8fb8c48674944bcaf8f9356488923e43138cc8af0ce07247862d1a7f1e  SA-MP-Plus-Setup.exe
+2829a9777b693968ed92bdd7dcd1a09a11b2d2d56d5ea40dad67da78bf08bc24  samp-launcher.exe
+c94eed245c2134219c7572f5cbe738d89814f395fbe97552fe5ad9f4839525d8  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+c8a0038b34d30d1ab2ab6867818b98c205d08b4b43bac24662a492e8d849a1aa  samp-server-windows-x64.exe
+05b5c1a46fb1794ae2ac5d9d7d53dee847119b53357fac881ca2c8bc7d9eca50  samp-server-windows-x64.zip
+4a388c6a8d3ad8e8a1c3620ec17d2dbd6deb754b8c134a4a83a7633c71a54362  samp-server-linux-x64
+b8cecba738f18e6783d8173f2cdb48c18e69f048e53bc8f7d60d7d6d5e23914d  samp-server-linux-x64.tar.gz
+8c0dddb6f29c7fbf3759c8585922be853e8799a0882da63d0a6cf9dae0cc8ecb  server.cfg.example
+```
+
+---
+
 ## v0.41.2 — 2026-12-25 01:45 UTC+3
 
 - **Date:** 2026-12-25 01:45 UTC+3
