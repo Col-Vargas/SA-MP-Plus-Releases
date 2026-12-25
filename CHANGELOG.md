@@ -1,5 +1,37 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.43.1 — 2026-12-26 02:08 UTC+3
+
+- **Date:** 2026-12-26 02:08 UTC+3
+- **Protocol:** `v48` (`SAMP 0.3DL-R2`)
+- **Source commit:** `a53112e`
+- **GitHub Release:** [v0.43.1](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.43.1)
+
+### Patch Notes
+- Textdraws show Turkish letters and other languages (Polish, Czech, Russian, Greek and more) in all four fonts. Send plain text, no replacement codes needed. `GameText` shows the letters GTA has; the others lose their mark.
+- Fixed: after a teleport into a busy map the ground, buildings and cars could take up to 20 seconds to appear. They are now there at once.
+- Fixed: F4 works while a dialog or the chat is open, and also on servers that respawn dead players by themselves (weapon-config).
+- The black outline of chat, 3D labels and name tags is thinner on screens wider than 1280 pixels.
+- A refused spawn no longer shows the white "denied this spawn request" line, as in the original.
+- Scripts: `GetPlayerScore` always returned 0, and `GetPlayerSkin` returned 0 after class selection. Both are fixed.
+- Scripts: `sscanf` reads a number that is followed by a space, as the plugin does. Vehicle lists that did not load now load.
+
+### SHA-256 Checksums
+```text
+a55c32b4642e93a25a8a4d631f7a05e0c12ba1c5848437ce6d3bd08f513379f9  SA-MP-Plus-Setup.exe
+ff5cea614610dee586d6e8134a795aa0671d65fb2dcfcc5eae681b35a8d70f45  samp-launcher.exe
+bacb76abff573e123756d7f3f145e251324c524cbe9dd8136d5d0d5beb8e0c66  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+5d4580d8b677b251b0c5bb700e7631ebcdf74e1c08e52077d466a8159cd3c059  samp-server-windows-x64.exe
+0766788ea18ccce95bcd64f606d04d13b4271e24f02fba53d7da7d997a890d15  samp-server-windows-x64.zip
+eef7fc8f2f4f50fffa4ff8f58de30e479829b483e2bc664e9c8cf8b53e5886cd  samp-server-linux-x64
+ccb9418d1845b70efb0e0d2e357267b959ab7d5286d811741768ebacd144162a  samp-server-linux-x64.tar.gz
+d93a2b3c53eacc50747984ba9299124daae9d3c722f04bc270a57c817c11388b  server.cfg.example
+```
+
+---
+
 ## v0.43.0 — 2026-12-26 00:14 UTC+3
 
 - **Date:** 2026-12-26 00:14 UTC+3
