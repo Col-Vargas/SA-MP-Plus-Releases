@@ -66,3 +66,16 @@ name_tag_los 1
 # server list & Server Info panel (PNG/JPEG/GIF/BMP/WebP, http:// or https://,
 # max 255 bytes; short redirect URLs up to 2048 bytes target are supported).
 # banner https://cdn.example.com/banners/my-server.webp
+
+# Optional square server logo (512x512 - 1024x1024, https:// recommended for
+# Discord Rich Presence; falls back to HTTPS banner, then SA-MP+ logo).
+# logo https://cdn.example.com/logos/my-server.png
+
+# Optional clickable HTTPS website or Discord invite link shown in Rich Presence.
+# discord_url https://discord.gg/my-server
+
+# Allow Discord "Join" & "Invite to Play" buttons for publicly routable IPs (`1`/`0`).
+# discord_invites 1
+
+# Discord member-list display mode: `name` (0 = SA-MP+), `state` (1), or `details` (2 = server name).
+# discord_display name

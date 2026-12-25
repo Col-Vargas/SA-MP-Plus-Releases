@@ -1,5 +1,35 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.42.0 — 2026-12-25 05:17 UTC+3
+
+- **Date:** 2026-12-25 05:17 UTC+3
+- **Protocol:** `v47` (`SAMP 0.3DL-R2`)
+- **Source commit:** `5c3532c`
+- **GitHub Release:** [v0.42.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.42.0)
+
+### Patch Notes
+- Discord Rich Presence: pure-Rust native Windows Named Pipe integration showing the active server name, game mode, live player count, elapsed session timer, and clickable HTTPS server link (`discord=1` in `sa-mp.cfg`, toggleable in Launcher Settings and in-game `F2` Display settings).
+- Server logos & banners on Discord and Launcher: automatic HTTPS `logo` -> HTTPS `banner` -> embedded `sampplus_logo` fallback chain for Rich Presence artwork, plus crisp square server logos next to the title inside the Launcher's Server Properties dialog.
+- One-click Discord Game Invites ("Join" & "Invite to Play"): party & join-secret support for publicly routable servers (with automatic localhost/LAN invite protection), `discord-<APP_ID>://` URI registration in Setup and Launcher self-repair, and a safe server-switch confirmation prompt when GTA:SA is already running.
+- Server config & Pawn API: new `logo`, `discord_url`, `discord_invites`, and `discord_display` keys in `server.cfg`, `logo` rule in `SMP2` UDP rule replies, and Pawn natives `SetServerLogoUrl`, `SetServerBannerUrl`, and `SetPlayerDiscordState`.
+- Protocol 47: client and server must both be v0.42.0.
+
+### SHA-256 Checksums
+```text
+3188f4791a5310082126add24bdedd53f7dfbae2784e79f1f1edec2e9dca3aa2  SA-MP-Plus-Setup.exe
+4b3a60199e7164c32393f739eec6358fd4bff88a4512c32ee7d9f70ac4b18ad2  samp-launcher.exe
+145d48ff596454440a6d912148543704f0d69fe1bb1471c837a37e1beeacbf67  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+1a0a1b3af611abd821dce2fcdd6d494d913df5ded810ab831eca73ff655c78d5  samp-server-windows-x64.exe
+563e185a9b02a20ab9c16bfbeeb7045f71e7a8dda2fcb2034f57ecf14250f2af  samp-server-windows-x64.zip
+a574c26487f69a200c247fdda87565c53a51359e0c0b9b892aa07df490ec0b6b  samp-server-linux-x64
+ffa64bed35c02447912c736ab10b2488a3c646bed422aa5c46b981fa9f5f0a8f  samp-server-linux-x64.tar.gz
+d93a2b3c53eacc50747984ba9299124daae9d3c722f04bc270a57c817c11388b  server.cfg.example
+```
+
+---
+
 ## v0.41.3 — 2026-12-25 03:02 UTC+3
 
 - **Date:** 2026-12-25 03:02 UTC+3
