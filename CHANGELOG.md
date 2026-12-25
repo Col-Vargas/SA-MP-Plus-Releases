@@ -1,5 +1,44 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.43.0 — 2026-12-26 00:14 UTC+3
+
+- **Date:** 2026-12-26 00:14 UTC+3
+- **Protocol:** `v48` (`SAMP 0.3DL-R2`)
+- **Source commit:** `0dee53e`
+- **GitHub Release:** [v0.43.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.43.0)
+
+### Patch Notes
+- Fist fights are in sync: punches, lunges and hit reactions play once and at the same place on both screens.
+- Climbing and jumping: other players no longer cut the animation short, jump twice or teleport onto the ledge.
+- Fixed: a plane or car that had flown away hung in the air where you last saw it. Far vehicles now leave your game and come back at their real place.
+- Burning players show their flames on every screen, also from far away. Explosions are visible from further away.
+- Maps: objects show as far as the script asks (`CreateObject` and streamer draw distance), up to 4000 at a time instead of 1000. The map is sent once per player, not once per script, and loads nearest first.
+- Maps look right: object textures no longer stay missing, and coloured materials are lit instead of black.
+- Fixed a crash with coloured objects at the change between day and night colours.
+- World boundaries (`SetPlayerWorldBounds`) work as in the original: you are pushed back and told to stay inside.
+- `OnPlayerTakeDamage` is called for falls, water, fire and explosions too, so servers with their own health system have fall damage again.
+- Weapons that SA-MP does not allow (19-21 and everything above 46) cannot be given by any script.
+- Fixed holes in the world: when you turned the camera, the ground far away was missing for a moment and the sky showed through. Some far roads and rocks were missing all the time.
+- Fixed holes and strips in the sea when you look at it from high up or with a wide view.
+- Better frame rates, most of all at night: lamps, light cones, light pools, sounds and object streaming need less of the processor.
+- Protocol 48: client and server must both be v0.43.0.
+
+### SHA-256 Checksums
+```text
+1b3bd6a94f27ee35bc231ee82ee62496d514fcf12980e3c028ba94fa7034fc79  SA-MP-Plus-Setup.exe
+bf1a15a24dffbf209cc77161b2d8ff46dae80283b95962bbc6bb712bdf87de71  samp-launcher.exe
+8ff8e2c8a9d85c0697b43effb1d14a2c582742a3f99bfe5d168e05431a9a681a  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+eefdd744b5d8600e092e5e2c8e59492fa63f8cd495cf3ed7cf634f5ca11848f5  samp-server-windows-x64.exe
+549221fa8404b1726e18aacab5d12c7c9d14db6124d1493ba990acf28a7569fe  samp-server-windows-x64.zip
+a0c6b0ab321d1d4f73d206ee4b76b5c1e59e363e4b8097883d4a0008a60d4cbb  samp-server-linux-x64
+d8a330796d5d28a9c4938b61e422dcd8fc677583b9494264baea96239d1cf9d3  samp-server-linux-x64.tar.gz
+d93a2b3c53eacc50747984ba9299124daae9d3c722f04bc270a57c817c11388b  server.cfg.example
+```
+
+---
+
 ## v0.42.0 — 2026-12-25 05:17 UTC+3
 
 - **Date:** 2026-12-25 05:17 UTC+3
