@@ -1,5 +1,34 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.43.2 — 2026-12-26 04:51 UTC+3
+
+- **Date:** 2026-12-26 04:51 UTC+3
+- **Protocol:** `v48` (`SAMP 0.3DL-R2`)
+- **Source commit:** `6eba36f`
+- **GitHub Release:** [v0.43.2](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.43.2)
+
+### Patch Notes
+- Objects attached to players are now visible: laser pointers, handcuffs, hats, bags and other accessories, on you and on everyone else, with their colours.
+- Fixed: police cars and some other vehicles were locked. Every car is open unless the server locks it.
+- Fixed: bullets landed above the crosshair in windowed and borderless mode. They now go exactly where the crosshair points, on every screen shape.
+- The chat outline is the original one again on screens wider than 1280 pixels.
+
+### SHA-256 Checksums
+```text
+7f84c8e80a73b1b8fdd2ff6b9f68e864db3b6e0b8b9c3708db7a66040deb8151  SA-MP-Plus-Setup.exe
+4fe433a160479bc1b175166801cfe740b329bac22dd83e0e5eb14fdba6b20a86  samp-launcher.exe
+07380c96f7085ffc880ddcfe2d0c189b77412ec81e36164d532efed99f8631b0  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+44511bd06a04b2e74f6d9fdbd0f8f9a9cd73fb91ab17d538bd64df61e39ac55f  samp-server-windows-x64.exe
+19c04b5ad5c039e2e304be97ea487bfa6da2cae39d1b2167882f8bf1f95b8e20  samp-server-windows-x64.zip
+d3eff7edcf8eda838e1029a0506d1e678cda84367f29ded3efb527c83e50317b  samp-server-linux-x64
+4b15bf383b2d6a7e46e14693be965500b8b50e597a92d6c290e48400585c3dfd  samp-server-linux-x64.tar.gz
+d93a2b3c53eacc50747984ba9299124daae9d3c722f04bc270a57c817c11388b  server.cfg.example
+```
+
+---
+
 ## v0.43.1 — 2026-12-26 02:08 UTC+3
 
 - **Date:** 2026-12-26 02:08 UTC+3
