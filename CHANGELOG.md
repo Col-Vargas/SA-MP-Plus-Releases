@@ -1,5 +1,46 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.44.0 — 2026-12-27 03:09 UTC+3
+
+- **Date:** 2026-12-27 03:09 UTC+3
+- **Protocol:** `v49` (`SAMP 0.3DL-R2`)
+- **Source commit:** `6a67e08`
+- **GitHub Release:** [v0.44.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.44.0)
+
+### Patch Notes
+- Custom vehicles: servers can add their own cars with their own model, handling and engine sound (`AddVehicleModel`, `SetVehicleHandling`, `SetVehicleModelEngineSound`).
+- Custom weapons: own model, name, damage, clip, fire rate, range and shot sound (`AddCustomWeapon`, `SetWeaponStat`, `SetWeaponFireSound`).
+- Custom skins and objects (`AddCharModel`, `AddSimpleModel`) are now visible in the game.
+- Better frame rates: the sound files, vehicle shadows and the chat need much less of the processor.
+- MapFix by Nexius is built in: holes in the map of San Andreas are closed. Servers can switch it off with `EnableMapFix(false)`.
+- Official anti-cheat support: `EnableAntiCheat` and `OnAntiCheatDetection` report weapon, rapid fire, speed, teleport, jetpack and vehicle warp cheats.
+- Fixed: honest players were kicked for "Remote Jack" or "Seat Weapon" while driving or shooting. Scripts now know where each vehicle is and how much ammunition is left.
+- Fixed: speed, damage and fuel gauges of servers stayed at 0.
+- Fixed: tyres of empty cars burst when shot. As in the original, only the car you drive loses its tyres.
+- Fixed: key `Y` and other keys at streamer areas, commands without parameters, and handcuffs.
+- Fixed: settings that a server makes in `OnGameModeInit` (name tags, zone names, markers, NPCs, world time and weather) were lost.
+- F5 and `NetStats` show the real packet loss.
+- `PlayerPlaySound`, crime reports and audio streams play. Streams need the `bass.dll` of your game folder.
+- Scripts: SQLite (`db_open`), `HTTP` and many missing natives and callbacks were added.
+- Discord shows the SA-MP+ application.
+- Protocol 49: client and server must both be v0.44.0.
+
+### SHA-256 Checksums
+```text
+cc83bee29649af972798c234d98cb485d99c72b854a78cf0d3d157d62dcfd80a  SA-MP-Plus-Setup.exe
+b7813955c375d1661419d439ff4d6e674a12a59950a535edab691e7f9919aef1  samp-launcher.exe
+508edf56edf1c13216b459e7319ed64cb6c86a6d080d12cd88f74ea5ae497f20  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+a98c893fd671a618a03374320541353f370ee73a976788522669dfc0336c740f  samp-server-windows-x64.exe
+27ce64dc37ac19825e6882f383b222a3e508ea6c3917f0031137f1d9815546ac  samp-server-windows-x64.zip
+7d95ca07bfe9c17ca7f0d3d50659c1adf6cf03a2fb700c919e5dc1dcb4f6cd5a  samp-server-linux-x64
+038a7370006d185a4e09ebc57bac57506fa3f7b4043e0d13dc1f4d1e5177092d  samp-server-linux-x64.tar.gz
+d93a2b3c53eacc50747984ba9299124daae9d3c722f04bc270a57c817c11388b  server.cfg.example
+```
+
+---
+
 ## v0.43.2 — 2026-12-26 04:51 UTC+3
 
 - **Date:** 2026-12-26 04:51 UTC+3
