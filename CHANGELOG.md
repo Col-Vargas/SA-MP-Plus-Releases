@@ -1,5 +1,43 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.45.0 — 2026-12-27 07:06 UTC+3
+
+- **Date:** 2026-12-27 07:06 UTC+3
+- **Protocol:** `v50` (`SAMP 0.3DL-R2`)
+- **Source commit:** `126b297`
+- **GitHub Release:** [v0.45.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.45.0)
+
+### Patch Notes
+- New: **spatial audio**, controlled by the server. A sound can sit in a vehicle, on a player or at a place. In the car it is full; from outside it comes from the car's direction, gets quieter with distance and sounds dull behind closed doors and walls. Servers choose for each sound, and for each player, whether it plays spatially, normally or not at all, and set distance, muffling and echo (`CreateSound`, `SetSoundMode`, `AttachSoundToVehicle` and more). Files come from the server's `models` folder or from a web address. Needs the `bass.dll` of your game folder.
+- Car sounds: with a door or window open the music spreads outside as if you sat in the car; with everything shut it is muffled.
+- Places have their own acoustics: halls, garages, tunnels and metro stations echo. The game recognises closed places by itself; servers can set them (`CreateSoundRoom`, `SetSoundRoom`).
+- More control for scripts: `SetSoundOpen`, `SetSoundArea`, `MoveSound`, `FadeSound`, `SetSoundPitch`. Test it with `/metro`, `/room`, `/carwindows`.
+- Server security: a modified game can no longer drive a car it does not sit in, touch pickups and checkpoints from far away, or repair parked cars.
+- `RepairVehicle` and `SetVehicleHealth` hold while the car is being driven; late reports no longer undo them.
+- Drive-by for passengers as in the original: `H` leans out, `H` again sits back in the car, `Q` and `E` change the weapon.
+- A new splash screen, and the launcher logo in high resolution.
+- Fixed: a passenger who went back in after a drive-by stayed in the leaning pose, on every screen.
+- Fixed: Esc on the Chat page of the SA:MP+ settings closed the whole menu. It goes back one page now.
+- A smaller SA:MP+ mark in the pause menu.
+- Test gamemode: `/radio`, `/boombox`, `/soundmode`, `/sounddist`, `/soundoutside`, `/soundecho`, `/soundvol`, `/soundoff`.
+- Protocol 50: client and server must both be v0.45.0. Compile your scripts again with the new `sampplus.inc`.
+
+### SHA-256 Checksums
+```text
+02200f81106cc5b80143d1951f50bad3e44741f9334910fd3439abe49b821cdd  SA-MP-Plus-Setup.exe
+d8dac58e36a6e99bdc7f4a05f6e07ae166732439bef27857dd6a2a3ecf8ae65f  samp-launcher.exe
+65b8d38ba74a4efe3979b7c89597b5311a880eb0e79fa0fe8977289d106ebb80  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+0975efb81ce8ee395f0c85534c1efbed410da62362f89c40aaa489236fcd67fc  samp-server-windows-x64.exe
+c84a557dde5ed8e63a65e1ba80b7589fbca0a8eba7550ef98205c999c8682e4a  samp-server-windows-x64.zip
+dc3b0a63c5aa1e756924fb1735ff000c378aed3c39815f1677296116223a3a75  samp-server-linux-x64
+cd6c59a8c70db82df517d4a7b053d51ce7dc6234ba4a53ab6e23c2067c6b0f1b  samp-server-linux-x64.tar.gz
+d93a2b3c53eacc50747984ba9299124daae9d3c722f04bc270a57c817c11388b  server.cfg.example
+```
+
+---
+
 ## v0.44.0 — 2026-12-27 03:09 UTC+3
 
 - **Date:** 2026-12-27 03:09 UTC+3
