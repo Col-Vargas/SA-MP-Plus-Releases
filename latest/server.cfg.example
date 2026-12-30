@@ -29,6 +29,10 @@ maxnpc 10
 # Enable (`1`) or disable (`0`) the UDP SMP2 server-list query responder.
 query 1
 
+# How much a player's draw distance setting may widen the map they are sent (1 to 4).
+# 1 gives the least away; docs/MAP_STREAMING.md.
+map_detail_limit 4
+
 # Optional Pawn `.amx` gamemode path (relative paths resolve next to server.cfg).
 # gamemode_amx gamemodes/zmod.amx
 

@@ -1,5 +1,53 @@
 # SA-MP+ Release History and Patch Notes
 
+## v0.46.0 — 2026-12-31 02:44 UTC+3
+
+- **Date:** 2026-12-31 02:44 UTC+3
+- **Protocol:** `v51` (`SAMP 0.3DL-R2`)
+- **Source commit:** `0375c5a`
+- **GitHub Release:** [v0.46.0](https://github.com/Col-Vargas/SA-MP-Plus-Releases/releases/tag/v0.46.0)
+
+### Patch Notes
+- New: **change scripts without a restart**. `gmx`, `changemode`, `loadfs`, `unloadfs` and `reloadfs` work in the server console and with `/rcon`. Players stay connected: they see the class selection again after a new gamemode and notice nothing when a filterscript changes. A broken file is refused and the server runs on.
+- New: **groups with rights**. `access.cfg` says which server commands a group may use; `grant <player id> <group>` puts a player with an Epic account confirmed by Easy Anti-Cheat into one.
+- New: **bans by Epic account** for servers with Easy Anti-Cheat. `EAC_Ban` and `eacban` close your server to an account, whatever name or address it comes with. The banned player sees why and for how long. `#include <sampplus.ac>` has the natives and callbacks.
+- New: with `eac required` the game is checked **before** the player comes in. Nobody sees a player who does not pass, and nobody has to wait for the first spawn.
+- New: **webhook** for servers with Easy Anti-Cheat. `eac_webhook` in `server.cfg` or `EAC_SetWebhook` sends bans, findings and your own events as signed JSON to an address of yours.
+- New: `HTTP()` takes `https://` addresses.
+- **No more limits except `maxplayers`**: vehicles, objects, pickups, labels, actors, textdraws, zones, classes, timers, PVars and more go as far as their id allows; streamer objects have no limit. Scripts that need larger arrays define `MAX_VEHICLES` and the like before `#include <sampplus>`.
+- Fixed: flickering patches on walls, ivy and signs in the distance.
+- Fixed: glass buildings downtown flickered, and distant roads, floors and walls shimmered.
+- Fixed: lights on the ground were cut off in a straight line when seen from far away.
+- Fixed: objects close to you appeared late, above all from a helicopter. The nearest ones load first now.
+- New: **open car doors are solid**. Bullets hit them, and walking into a door pushes it open or shut. Other players see how far your doors are open.
+- Fixed: more than 32 timers due at the same time were delayed.
+- Fixed: an object made while nobody was online could be missing for the first player.
+- Fixed: textdraws of two scripts could overwrite each other.
+- Security: a wrong RCON password is no longer written to the log, and the public client no longer contains the developers' test driver.
+- New: **the server decides what of the map each player gets**. Objects made for a virtual world, an interior or one player go only to those players; the rest of the map comes as you get near. The same for vehicles, pickups, 3D texts and actors. Joining a server with a big map is much faster.
+- `CreateDynamicObject` now honours its `worldid`, `interiorid` and `playerid`: objects of another world are no longer visible.
+- New native `TogglePlayerMapStreaming(playerid, bool:enable)`: send nothing of the map until the player has logged in.
+- Custom files go only to players who need them, and the list is signed: the game remembers each server's key and refuses files that somebody else put in. The server makes `server.key` at the first start with custom files; keep a copy and never share it.
+- Fixed: a player who spawned, or came back from a pause, beside 28 or more others was disconnected.
+- Smoother on full servers: the work for all players no longer falls into one moment.
+- Protocol 51: client and server must both be v0.46.0. Compiled scripts keep working; the new `sampplus.inc` is only needed for the new native.
+
+### SHA-256 Checksums
+```text
+2559df5f6d93e723babdc7dca121e5e624f7a508a8772259c9b3990c03c11444  SA-MP-Plus-Setup.exe
+be77f123274351c1fe4484c568efcd00fb21315ae58d226a53ac639880eeaecc  samp-launcher.exe
+4e6d72a33e09c8bf6a902fcc3c66fe64efb238be8f631be37934e097017b8ba7  sampplus.dll
+8e18d75366716f37ed5d1d942da9647445ddaf8393e0b67aa3ae73323063c57a  vorbisFile.dll
+d88028512fbf82ce4e002818346d0c990a4100229bed34cc6bbf491c3225de90  dxvk.conf
+7501b6754041d145efb8c62ae7a96a4cfb21494d02875d3e2e6e629d0132b410  samp-server-windows-x64.exe
+1f29b2a14566e590d0c04bf1d42284d4b9808a4f6636cba567c227a28f3521b4  samp-server-windows-x64.zip
+db9173ee7dce4a83fb92dd87d165bd9be0c82cfe4cd62a6eb2d637b8a4ead7c2  samp-server-linux-x64
+077dbd62a3da9e56632b9e057a1e8c1b0f88c4469dca04c4458eccadef4f08bf  samp-server-linux-x64.tar.gz
+8964a2d7d8d4c267e6bb80d5917091524aef430e896a4595eac0928132880606  server.cfg.example
+```
+
+---
+
 ## v0.45.0 — 2026-12-27 07:31 UTC+3
 
 - **Date:** 2026-12-27 07:31 UTC+3
